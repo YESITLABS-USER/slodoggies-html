@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Services - SloDoggies</title>
+    <meta name="description" content="">
+
+    <link rel="icon" href="../fevicon.svg" type="image/svg+xml">
+
+    <!-- CSS -->
+    <link href="https://site-assets.fontawesome.com/releases/v6.5.2/css/all.css" rel="stylesheet">
+    <link href="../css/animation.css" rel="stylesheet">
+    <link href="../css/bootstrap.min.css" rel="stylesheet">
+    <link href="../css/style.css" rel="stylesheet">
+    <link href="../css/daterangepicker.css" rel="stylesheet">
+    <link href="../css/responsive.css" rel="stylesheet">
+    <!-- CSS -->
+</head>
+
+<body>
+
+    <main class="page-wrp">
+        <section class="page-in busines-reg">
+            <header class="page-head">
+                <div class="logo"><a href="../owner/home.html"><img src="../images/logo.svg" alt=""></a></div>
+            </header>
+
+            <section class="content-wrp account-privacy-pg">
+                <div class="row justify-content-center">
+                    <div class="col-lg-12">
+                        <div class="data-page business-reg-page">
+                            <h2><a href="business-registration.html"><img src="../images/left-arrow.svg" class="bus-reg-left-arrow"></a>Add Services</h2>
+                            <form action="#" method="post">
+                            <label class="heading">Service Title</label>
+                            <input type="text" placeholder="Enter name" class="text-field">
+                            <label class="heading">Description</label>
+                            <textarea class="description" placeholder="Enter Description"></textarea>
+                            <label class="heading">Price ($)</label>
+                            <input type="text" placeholder="Enter amount" class="text-field">
+                            <label class="heading">Additional Media</label>
+                            <div class="upload-media-wrp">
+                                            <label>
+                                                <i class="fa-solid fa-arrow-up-from-bracket"></i>
+                                                <span>upload Here</span><input type="file" hidden="">
+                                            </label>
+                                            <div class="upload-media-grid">
+                                                <div class="upload-media-grid-in">
+                                                    <img src="../images/media/1.svg" alt="">
+                                                    <button class="remove"><i class="fa-solid fa-xmark"></i></button>
+                                                </div>
+                                                <div class="upload-media-grid-in">
+                                                    <img src="../images/media/2.svg" alt="">
+                                                    <button class="remove"><i class="fa-solid fa-xmark"></i></button>
+                                                </div>
+                                                <div class="upload-media-grid-in">
+                                                    <img src="../images/media/3.svg" alt="">
+                                                    <button class="remove"><i class="fa-solid fa-xmark"></i></button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="text-end">
+                                            <a href="#add-service-popup" data-bs-toggle="modal" class="primary-cta text-end w-25 mt-4">Add Service</a>
+                                        </div>
+                            </form>  
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </section>
+    </main>
+
+    <!-- Add Service-POPUP -->
+
+    <div class="modal fade small-modal" id="add-service-popup" tabindex="-1" aria-labelledby="exampleModalLabel"
+        aria-hidden="false">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                <div class="modal-body text-center p-4">
+                    <img src="../images/check_success.svg" alt="">
+                    <h1>Service Added Successfully!</h1>
+                    <p class="">Your service has been added.</p>
+                    <form action="">
+                        <div class="btn-grp mt-4">
+                            <!-- <input type="submit" value="Delete" class="primary-cta w-100"> -->
+                            <a href="#" class="primary-cta w-100 d-flex">
+                                <i class="fa-solid fa-plus me-2"></i>
+                               Add Another Services                  
+                            </a>
+                        </div>
+                        <div class="btn-grp mt-4">
+                            <!-- <input type="button" value="Cancel" class="non-active-cta w-100" data-bs-dismiss="modal"> -->
+                             <a href="#" class="non-active-cta succes-icon w-100"  data-bs-dismiss="modal">
+                                <img src="../images/home-popup-icon.svg" class="home-icon-width mb-0" alt=""> Go To Home
+                             </a>
+
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Add Service-POPUP -->
+
+    <!-- LOGOUT-POPUP -->
+
+    <div class="modal fade small-modal" id="logout-popup" tabindex="-1" aria-labelledby="exampleModalLabel"
+        aria-hidden="false">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                <div class="modal-body text-center p-4">
+                    <img src="../images/logout_popup_icon.svg" alt="">
+                    <p class="mb-3">Are you sure you want to log out of your account?</p>
+                    <form action="../owner/login.html">
+                        <div class="btn-grp mt-4">
+                            <input type="button" value="Cancel" class="non-active-cta w-100" data-bs-dismiss="modal">
+                            <input type="submit" value="Logout" class="primary-cta w-100">
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- LOGOUT-POPUP -->
+
+
+
+    <!-- JS -->
+    <script src="../js/jquery.js"></script>
+    <script src="../js/bootstrap.bundle.min.js"></script>
+    <script src="../js/animation.js"></script>
+    <script src="../js/moment.min.js"></script>
+    <script src="../js/daterangepicker.min.js"></script>
+    <script src="../js/custom.js"></script>
+    <!-- JS -->
+</body>
+
+</html>

@@ -1,0 +1,3571 @@
+@media only screen and (min-width:1280px) and (max-width:1366px) {
+    .pet-sec {
+        width: 45%;
+    }
+
+    nav.sidebar {
+        width: 250px;
+    }
+
+    section.page-in {
+        width: calc(100% - 300px);
+    }
+
+    .post-gallery-in a img.play-icon {
+        width: 50px;
+    }
+
+    .top-providers-card {
+        width: 31.9%;
+    }
+
+    .saved-post-in {
+        width: 234px;
+        height: 255px;
+    }
+
+    .my-events-in {
+        width: 48.9%;
+    }
+
+    .login-flow-scroll {
+        padding-right: 15px;
+    }
+}
+
+@media only screen and (min-width:1000px) and (max-width:1299px) {
+    .medium-modal .modal-dialog {
+        max-width: 550px;
+    }
+
+    .login-flow-wrp .row .login-flow-col.w-65 {
+        width: 55%;
+    }
+
+    .login-flow-wrp .row .login-flow-col.w-35 {
+        width: 45%;
+    }
+
+    .login-flow-scroll {
+        padding-right: 1rem;
+    }
+
+    .login-flow-data {
+        height: auto;
+
+        h1 {
+            font-size: 26px;
+        }
+    }
+
+    .login-flow-wrp.forgot-password-wrp .login-flow-data {
+        height: 100%;
+    }
+
+    .login-flow-wrp.forgot-password-wrp .login-flow-scroll {
+        padding-right: 0rem;
+    }
+
+    .login-flow-data form input.primary-cta {
+        margin-top: 15px;
+    }
+
+    a.back-icon {
+        top: 0rem;
+        right: 0rem;
+    }
+
+    .input-field-code-in {
+        width: 50px;
+        height: 50px;
+    }
+
+    #account-created-success .modal-body {
+        padding: 3rem 1rem;
+    }
+
+    main.page-wrp {
+        padding: .6rem !important;
+        gap: 10px;
+    }
+
+    nav.sidebar {
+        width: 35%;
+        height: auto;
+        padding: .5rem;
+        border-radius: 10px;
+    }
+
+    section.page-in {
+        width: calc(100% - 0px);
+        height: auto;
+        border-radius: 10px;
+        padding: 0.5rem;
+        overflow: auto;
+    }
+
+    header.page-head {
+        padding: 0.5rem;
+        border-radius: 10px;
+    }
+
+    header.page-head .logo {
+        width: 140px;
+    }
+
+    .head-right-sec {
+        gap: 8px;
+    }
+
+    .post-head {
+        padding: .5rem;
+        flex-wrap: wrap;
+    }
+
+    .navbar-collapse.offcanvas.offcanvas-end .offcanvas-header {
+        width: 100%;
+        justify-content: flex-end;
+        padding: 0;
+    }
+
+    nav.sidebar .navbar-collapse .navbar-nav {
+        padding-right: 10px;
+    }
+
+    .navbar-collapse.offcanvas.offcanvas-end .offcanvas-header button.btn-close {
+        filter: invert(0.7);
+        opacity: 1;
+    }
+
+    .post-profile {
+        width: 45px;
+        height: 45px;
+    }
+
+    button.post-field {
+        width: calc(100% - 120px);
+        height: 45px;
+        font-size: 14px;
+    }
+
+    button.post-btn {
+        width: 45px;
+        height: 45px;
+        padding: 9px;
+    }
+
+    .post-top-info {
+        align-items: baseline;
+        padding: 0.8rem;
+        gap: 8px;
+        flex-wrap: wrap;
+    }
+
+    .post-top-data p {
+        font-size: 14px;
+        gap: 10px;
+    }
+
+    .post-top-pro a img {
+        width: 42px;
+        height: 42px;
+    }
+
+    .post-top-pro a img.petpro {
+        margin-left: -15px;
+        margin-bottom: -15px;
+    }
+
+    .post-media .carousel {
+        height: 230px;
+    }
+
+    .post-footer {
+        padding: .8rem;
+
+        ul {
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+    }
+
+    .utility-icon {
+        width: 22px;
+    }
+
+    .btn-grp {
+        flex-wrap: wrap;
+    }
+
+    section.content-wrp.home-page .row {
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    section.content-wrp.home-page .row>* {
+        padding-left: 0;
+        padding-right: 0;
+        width: 68.333333%;
+    }
+
+    .choose-pet label,
+    .choose-pet button.add-pet {
+        width: 17.6%;
+        height: 105px;
+    }
+
+    .upload-media-grid-in {
+        width: 79px;
+        height: 79px;
+    }
+
+    .daterangepicker {
+        width: auto;
+    }
+
+    .custom-play-button {
+        width: 40px;
+        height: 40px;
+    }
+
+    .notifi-data {
+        gap: 10px;
+    }
+
+    .notifi-info p {
+        font-size: 14px;
+    }
+
+    .notifi-right button.notifi-right-cta {
+        height: 32px;
+        padding: 0 0.8rem;
+        font-size: 14px;
+    }
+
+    .notifi-right-post {
+        width: 40px;
+        height: 40px;
+        margin-left: auto;
+    }
+
+    .small-modal .modal-body h1 {
+        font-size: 20px;
+    }
+
+    .small-modal .modal-body p {
+        font-size: 16px;
+    }
+
+    #edit-post-popup .btn-grp input {
+        width: 50%;
+    }
+
+    .my-events-info-left,
+    .my-events-info-right {
+        width: 50%;
+    }
+
+    .my-events-info-right p {
+        justify-content: flex-end;
+    }
+
+    .discover-filter ul {
+        gap: 8px;
+    }
+
+    .discover-filter ul li button.nav-link {
+        padding: 0.6rem 0.4rem;
+    }
+
+    .my-events-in a.primary-cta {
+        padding: 0;
+    }
+
+    .my-events-image {
+        height: 180px;
+    }
+
+    .data-page {
+        padding: .8rem;
+    }
+
+    .my-events-wrp ul {
+        flex-wrap: nowrap;
+    }
+
+    .my-events-wrp ul#pills-tab li.nav-item {
+        min-width: 50%;
+    }
+
+    .messages-page-wrp {
+        flex-wrap: nowrap;
+        gap: 10px;
+        height: calc(100% - 55px);
+    }
+
+    .messenger-wrp {
+        width: 50%;
+    }
+
+    .messenger-usr-pro {
+        width: 40px;
+        height: 40px;
+    }
+
+    .messenger-inbox {
+        width: 50%;
+    }
+
+    .inbox-head-pro {
+        width: 40px;
+        height: 40px;
+    }
+
+    .messages-inbox-grp {
+        padding: 1rem 0.5rem 7rem 0.5rem;
+    }
+
+    .left-side .chat {
+        width: calc(100% - 60px);
+    }
+
+    .left-side .pro-stat {
+        width: 40px;
+        height: 40px;
+    }
+
+    .post-or-media {
+        width: 100%;
+        padding: .8rem;
+    }
+
+    .messages-type-send {
+        padding: 0;
+    }
+
+    .post-or-media-in {
+        height: auto;
+    }
+
+    .event-pro-wrp {
+        padding: 0.5rem;
+    }
+
+    .top-providers-card {
+        width: 48.5%;
+    }
+
+    .top-providers-info-tags {
+        flex-wrap: wrap;
+    }
+
+    .pet-and-profile-wrp {
+        flex-wrap: wrap;
+        padding: .8rem;
+    }
+
+    .pet-sec {
+        width: 50%;
+    }
+
+    .pet-sec-image {
+        width: 80px;
+        height: 80px;
+    }
+
+    .pet-sec-info {
+        width: calc(100% - 95px);
+        align-items: flex-start;
+        gap: 6px;
+    }
+
+    .pet-sec-info .tags {
+        justify-content: center;
+    }
+
+    .profile-sec {
+        width: 50%;
+    }
+
+    .profile-sec .btn-grp {
+        gap: 10px;
+        justify-content: flex-end;
+        width: 100%;
+        flex-wrap: nowrap;
+    }
+
+    .profile-sec .btn-grp input,
+    .profile-sec .btn-grp a {
+        min-width: auto;
+        width: 100px !important;
+        padding: 0;
+        font-size: 14px;
+    }
+
+    .own-profile-wrp {
+        padding: .8rem;
+    }
+
+    section.discover-page .data-page {
+        padding: .8rem;
+    }
+
+    .my-events-info-right p {
+        img {
+            width: 15px;
+        }
+
+        i {
+            font-size: 18px;
+        }
+    }
+
+    .btn-grp input,
+    .btn-grp a {
+        width: 50% !important;
+        padding: 0 1rem;
+    }
+
+    button.add-pet {
+        padding: 0;
+
+        img {
+            width: 50%;
+        }
+    }
+
+    .saved-post-in {
+        width: 32.3%;
+        height: auto;
+    }
+
+    nav.sidebar .navbar-collapse {
+        padding: 1.5rem 0.5rem 0.5rem 0.5rem;
+    }
+
+    .pet-places-wrp {
+        display: flex;
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .pet-places-in {
+        width: 48.9%;
+    }
+
+    .left-side,
+    .right-side {
+        width: 90%;
+    }
+
+    #delete-chat-popup .modal-dialog {
+        max-width: 350px;
+    }
+
+    .my-events-wrp .my-events-info {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .my-events-wrp .my-events-info .my-events-info-left,
+    .my-events-wrp .my-events-info .my-events-info-right {
+        width: 100%;
+    }
+
+    .my-events-wrp .my-events-info .my-events-info-right p {
+        justify-content: flex-start;
+    }
+
+    .my-events-in {
+        width: 48.5%;
+    }
+
+    .post-gallery-in a {
+        border-radius: 10px;
+
+        img.play-icon {
+            width: 40px;
+        }
+    }
+}
+
+@media only screen and (min-width:912px) and (max-width:999px) {
+    .medium-modal .modal-dialog {
+        max-width: 550px;
+    }
+
+    .login-flow-wrp .row .login-flow-col.w-65 {
+        width: 55%;
+    }
+
+    .login-flow-wrp .row .login-flow-col.w-35 {
+        width: 45%;
+    }
+
+    .login-flow-scroll {
+        padding-right: 1rem;
+    }
+
+    .login-flow-data {
+        height: auto;
+
+        h1 {
+            font-size: 26px;
+        }
+    }
+
+    .login-flow-wrp.forgot-password-wrp .login-flow-data {
+        height: 100%;
+    }
+
+    .login-flow-wrp.forgot-password-wrp .login-flow-scroll {
+        padding-right: 0rem;
+    }
+
+    .login-flow-data form input.primary-cta {
+        margin-top: 15px;
+    }
+
+    a.back-icon {
+        top: 0rem;
+        right: 0rem;
+    }
+
+    .input-field-code-in {
+        width: 50px;
+        height: 50px;
+    }
+
+    #account-created-success .modal-body {
+        padding: 3rem 1rem;
+    }
+
+    main.page-wrp {
+        height: auto;
+        flex-direction: column;
+        padding: .6rem !important;
+        gap: 10px;
+    }
+
+    nav.sidebar {
+        width: 100%;
+        height: auto;
+        padding: .5rem;
+        border-radius: 10px;
+    }
+
+    section.page-in {
+        width: calc(100% - 0px);
+        height: auto;
+        border-radius: 10px;
+        padding: 0.5rem;
+        overflow: auto;
+    }
+
+    header.page-head {
+        padding: 0.5rem;
+        border-radius: 10px;
+    }
+
+    header.page-head .logo {
+        width: 140px;
+    }
+
+    .head-right-sec {
+        gap: 8px;
+    }
+
+    .post-head {
+        padding: .5rem;
+        flex-wrap: wrap;
+    }
+
+    .navbar-collapse.offcanvas.offcanvas-end .offcanvas-header {
+        width: 100%;
+        justify-content: flex-end;
+        padding: 0;
+    }
+
+    nav.sidebar .navbar-collapse .navbar-nav {
+        padding-right: 0;
+    }
+
+    .navbar-collapse.offcanvas.offcanvas-end .offcanvas-header button.btn-close {
+        filter: invert(0.7);
+        opacity: 1;
+    }
+
+    .post-profile {
+        width: 45px;
+        height: 45px;
+    }
+
+    button.post-field {
+        width: calc(100% - 120px);
+        height: 45px;
+        font-size: 14px;
+    }
+
+    button.post-btn {
+        width: 45px;
+        height: 45px;
+        padding: 9px;
+    }
+
+    .post-top-info {
+        align-items: baseline;
+        padding: 0.8rem;
+        gap: 8px;
+        flex-wrap: wrap;
+    }
+
+    .post-top-data p {
+        font-size: 14px;
+        gap: 10px;
+    }
+
+    .post-top-pro a img {
+        width: 42px;
+        height: 42px;
+    }
+
+    .post-top-pro a img.petpro {
+        margin-left: -15px;
+        margin-bottom: -15px;
+    }
+
+    .post-media .carousel {
+        height: 230px;
+    }
+
+    .post-footer {
+        padding: .8rem;
+
+        ul {
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+    }
+
+    .utility-icon {
+        width: 22px;
+    }
+
+    .btn-grp {
+        flex-wrap: wrap;
+    }
+
+    section.content-wrp.home-page .row {
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    section.content-wrp.home-page .row>* {
+        padding-left: 0;
+        padding-right: 0;
+    }
+
+    .choose-pet label,
+    .choose-pet button.add-pet {
+        width: 17.6%;
+        height: 105px;
+    }
+
+    .upload-media-grid-in {
+        width: 79px;
+        height: 79px;
+    }
+
+    .daterangepicker {
+        width: auto;
+    }
+
+    .custom-play-button {
+        width: 40px;
+        height: 40px;
+    }
+
+    .notifi-data {
+        gap: 10px;
+    }
+
+    .notifi-info p {
+        font-size: 14px;
+    }
+
+    .notifi-right button.notifi-right-cta {
+        height: 32px;
+        padding: 0 0.8rem;
+        font-size: 14px;
+    }
+
+    .notifi-right-post {
+        width: 40px;
+        height: 40px;
+        margin-left: auto;
+    }
+
+    .small-modal .modal-body h1 {
+        font-size: 20px;
+    }
+
+    .small-modal .modal-body p {
+        font-size: 16px;
+    }
+
+    #edit-post-popup .btn-grp input {
+        width: 50%;
+    }
+
+    .my-events-info-left,
+    .my-events-info-right {
+        width: 50%;
+    }
+
+    .my-events-info-right p {
+        justify-content: flex-end;
+    }
+
+    .discover-filter ul {
+        gap: 8px;
+    }
+
+    .discover-filter ul li button.nav-link {
+        padding: 0.6rem 0.4rem;
+    }
+
+    .my-events-in a.primary-cta {
+        padding: 0;
+    }
+
+    .my-events-image {
+        height: 180px;
+    }
+
+    .data-page {
+        padding: .8rem;
+    }
+
+    .my-events-wrp ul {
+        flex-wrap: nowrap;
+    }
+
+    .my-events-wrp ul#pills-tab li.nav-item {
+        min-width: 50%;
+    }
+
+    .messages-page-wrp {
+        flex-wrap: nowrap;
+        gap: 10px;
+        height: calc(100% - 0px);
+    }
+
+    .messenger-wrp {
+        width: 50%;
+    }
+
+    .messenger-usr-pro {
+        width: 40px;
+        height: 40px;
+    }
+
+    .messenger-inbox {
+        width: 50%;
+    }
+
+    .inbox-head-pro {
+        width: 40px;
+        height: 40px;
+    }
+
+    .messages-inbox-grp {
+        padding: 1rem 0.5rem 7rem 0.5rem;
+    }
+
+    .left-side .chat {
+        width: calc(100% - 60px);
+    }
+
+    .left-side .pro-stat {
+        width: 40px;
+        height: 40px;
+    }
+
+    .post-or-media {
+        width: 100%;
+        padding: .8rem;
+    }
+
+    .messages-type-send {
+        padding: 0;
+    }
+
+    .post-or-media-in {
+        height: auto;
+    }
+
+    .event-pro-wrp {
+        padding: 0.5rem;
+    }
+
+    .top-providers-card {
+        width: 48.5%;
+    }
+
+    .top-providers-info-tags {
+        flex-wrap: wrap;
+    }
+
+    .pet-and-profile-wrp {
+        flex-wrap: wrap;
+        padding: .8rem;
+    }
+
+    .pet-sec {
+        width: 50%;
+    }
+
+    .pet-sec-image {
+        width: 80px;
+        height: 80px;
+    }
+
+    .pet-sec-info {
+        width: calc(100% - 95px);
+        align-items: flex-start;
+        gap: 6px;
+    }
+
+    .pet-sec-info .tags {
+        justify-content: center;
+    }
+
+    .profile-sec {
+        width: 50%;
+    }
+
+    .profile-sec .btn-grp {
+        gap: 10px;
+        justify-content: flex-end;
+        width: 100%;
+        flex-wrap: nowrap;
+    }
+
+    .profile-sec .btn-grp input,
+    .profile-sec .btn-grp a {
+        min-width: auto;
+        width: 100px !important;
+        padding: 0;
+        font-size: 14px;
+    }
+
+    .own-profile-wrp {
+        padding: .8rem;
+    }
+
+    section.discover-page .data-page {
+        padding: .8rem;
+    }
+
+    .my-events-info-right p {
+        img {
+            width: 15px;
+        }
+
+        i {
+            font-size: 18px;
+        }
+    }
+
+    .btn-grp input,
+    .btn-grp a {
+        width: 50% !important;
+        padding: 0 1rem;
+    }
+
+    button.add-pet {
+        padding: 0;
+
+        img {
+            width: 50%;
+        }
+    }
+
+    .saved-post-in {
+        width: 32.3%;
+        height: auto;
+    }
+
+    nav.sidebar .navbar-collapse {
+        width: 40%;
+    }
+
+    .pet-places-wrp {
+        display: flex;
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .pet-places-in {
+        width: 48.9%;
+    }
+
+    .left-side,
+    .right-side {
+        width: 90%;
+    }
+
+    #delete-chat-popup .modal-dialog {
+        max-width: 350px;
+    }
+
+    .my-events-wrp .my-events-info {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .my-events-wrp .my-events-info .my-events-info-left,
+    .my-events-wrp .my-events-info .my-events-info-right {
+        width: 100%;
+    }
+
+    .my-events-wrp .my-events-info .my-events-info-right p {
+        justify-content: flex-start;
+    }
+
+    .my-events-in {
+        width: 48.5%;
+    }
+}
+
+@media only screen and (min-width:800px) and (max-width:911px) {
+    .medium-modal .modal-dialog {
+        max-width: 550px;
+    }
+
+    .login-flow-wrp .row .login-flow-col.w-65 {
+        width: 55%;
+    }
+
+    .login-flow-wrp .row .login-flow-col.w-35 {
+        width: 45%;
+    }
+
+    .login-flow-scroll {
+        padding-right: 1rem;
+    }
+
+    .login-flow-data {
+        height: auto;
+
+        h1 {
+            font-size: 26px;
+        }
+    }
+
+    .login-flow-wrp.forgot-password-wrp .login-flow-data {
+        height: 100%;
+    }
+
+    .login-flow-wrp.forgot-password-wrp .login-flow-scroll {
+        padding-right: 0rem;
+    }
+
+    .login-flow-data form input.primary-cta {
+        margin-top: 15px;
+    }
+
+    a.back-icon {
+        top: 0rem;
+        right: 0rem;
+    }
+
+    .input-field-code-in {
+        width: 50px;
+        height: 50px;
+    }
+
+    #account-created-success .modal-body {
+        padding: 3rem 1rem;
+    }
+
+    main.page-wrp {
+        height: auto;
+        flex-direction: column;
+        padding: .6rem !important;
+        gap: 10px;
+    }
+
+    nav.sidebar {
+        width: 100%;
+        height: auto;
+        padding: .5rem;
+        border-radius: 10px;
+    }
+
+    section.page-in {
+        width: calc(100% - 0px);
+        height: auto;
+        border-radius: 10px;
+        padding: 0.5rem;
+        overflow: auto;
+    }
+
+    header.page-head {
+        padding: 0.5rem;
+        border-radius: 10px;
+    }
+
+    header.page-head .logo {
+        width: 140px;
+    }
+
+    .head-right-sec {
+        gap: 8px;
+    }
+
+    .post-head {
+        padding: .5rem;
+        flex-wrap: wrap;
+    }
+
+    .navbar-collapse.offcanvas.offcanvas-end .offcanvas-header {
+        width: 100%;
+        justify-content: flex-end;
+        padding: 0;
+    }
+
+    nav.sidebar .navbar-collapse .navbar-nav {
+        padding-right: 0;
+    }
+
+    .navbar-collapse.offcanvas.offcanvas-end .offcanvas-header button.btn-close {
+        filter: invert(0.7);
+        opacity: 1;
+    }
+
+    .post-profile {
+        width: 45px;
+        height: 45px;
+    }
+
+    button.post-field {
+        width: calc(100% - 120px);
+        height: 45px;
+        font-size: 14px;
+    }
+
+    button.post-btn {
+        width: 45px;
+        height: 45px;
+        padding: 9px;
+    }
+
+    .post-top-info {
+        align-items: baseline;
+        padding: 0.8rem;
+        gap: 8px;
+        flex-wrap: wrap;
+    }
+
+    .post-top-data p {
+        font-size: 14px;
+        gap: 10px;
+    }
+
+    .post-top-pro a img {
+        width: 42px;
+        height: 42px;
+    }
+
+    .post-top-pro a img.petpro {
+        margin-left: -15px;
+        margin-bottom: -15px;
+    }
+
+    .post-media .carousel {
+        height: 230px;
+    }
+
+    .post-footer {
+        padding: .8rem;
+
+        ul {
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+    }
+
+    .utility-icon {
+        width: 22px;
+    }
+
+    .btn-grp {
+        flex-wrap: wrap;
+    }
+
+    section.content-wrp.home-page .row {
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    section.content-wrp.home-page .row>* {
+        padding-left: 0;
+        padding-right: 0;
+    }
+
+    .choose-pet label,
+    .choose-pet button.add-pet {
+        width: 17.6%;
+        height: 105px;
+    }
+
+    .upload-media-grid-in {
+        width: 79px;
+        height: 79px;
+    }
+
+    .daterangepicker {
+        width: auto;
+    }
+
+    .custom-play-button {
+        width: 40px;
+        height: 40px;
+    }
+
+    .notifi-data {
+        gap: 10px;
+    }
+
+    .notifi-info p {
+        font-size: 14px;
+    }
+
+    .notifi-right button.notifi-right-cta {
+        height: 32px;
+        padding: 0 0.8rem;
+        font-size: 14px;
+    }
+
+    .notifi-right-post {
+        width: 40px;
+        height: 40px;
+        margin-left: auto;
+    }
+
+    .small-modal .modal-body h1 {
+        font-size: 20px;
+    }
+
+    .small-modal .modal-body p {
+        font-size: 16px;
+    }
+
+    #edit-post-popup .btn-grp input {
+        width: 50%;
+    }
+
+    .my-events-info-left,
+    .my-events-info-right {
+        width: 50%;
+    }
+
+    .my-events-info-right p {
+        justify-content: flex-end;
+    }
+
+    .discover-filter ul {
+        gap: 8px;
+    }
+
+    .discover-filter ul li button.nav-link {
+        padding: 0.6rem 0.4rem;
+    }
+
+    .my-events-in a.primary-cta {
+        padding: 0;
+    }
+
+    .my-events-image {
+        height: 180px;
+    }
+
+    .data-page {
+        padding: .8rem;
+    }
+
+    .my-events-wrp ul {
+        flex-wrap: nowrap;
+    }
+
+    .my-events-wrp ul#pills-tab li.nav-item {
+        min-width: 50%;
+    }
+
+    .messages-page-wrp {
+        flex-wrap: nowrap;
+        gap: 10px;
+        height: calc(100% - 0px);
+    }
+
+    .messenger-wrp {
+        width: 50%;
+    }
+
+    .messenger-usr-pro {
+        width: 40px;
+        height: 40px;
+    }
+
+    .messenger-inbox {
+        width: 50%;
+    }
+
+    .inbox-head-pro {
+        width: 40px;
+        height: 40px;
+    }
+
+    .messages-inbox-grp {
+        padding: 1rem 0.5rem 7rem 0.5rem;
+    }
+
+    .left-side .chat {
+        width: calc(100% - 60px);
+    }
+
+    .left-side .pro-stat {
+        width: 40px;
+        height: 40px;
+    }
+
+    .post-or-media {
+        width: 100%;
+        padding: .8rem;
+    }
+
+    .messages-type-send {
+        padding: 0;
+    }
+
+    .post-or-media-in {
+        height: auto;
+    }
+
+    .event-pro-wrp {
+        padding: 0.5rem;
+    }
+
+    .top-providers-card {
+        width: 48.5%;
+    }
+
+    .top-providers-info-tags {
+        flex-wrap: wrap;
+    }
+
+    .pet-and-profile-wrp {
+        flex-wrap: wrap;
+        padding: .8rem;
+    }
+
+    .pet-sec {
+        width: 50%;
+    }
+
+    .pet-sec-image {
+        width: 80px;
+        height: 80px;
+    }
+
+    .pet-sec-info {
+        width: calc(100% - 95px);
+        align-items: flex-start;
+        gap: 6px;
+    }
+
+    .pet-sec-info .tags {
+        justify-content: center;
+    }
+
+    .profile-sec {
+        width: 50%;
+    }
+
+    .profile-sec .btn-grp {
+        gap: 10px;
+        justify-content: flex-end;
+        width: 100%;
+        flex-wrap: nowrap;
+    }
+
+    .profile-sec .btn-grp input,
+    .profile-sec .btn-grp a {
+        min-width: auto;
+        width: 100px !important;
+        padding: 0;
+        font-size: 14px;
+    }
+
+    .own-profile-wrp {
+        padding: .8rem;
+    }
+
+    section.discover-page .data-page {
+        padding: .8rem;
+    }
+
+    .my-events-info-right p {
+        img {
+            width: 15px;
+        }
+
+        i {
+            font-size: 18px;
+        }
+    }
+
+    .btn-grp input,
+    .btn-grp a {
+        width: 50% !important;
+        padding: 0 1rem;
+    }
+
+    button.add-pet {
+        padding: 0;
+
+        img {
+            width: 50%;
+        }
+    }
+
+    .saved-post-in {
+        width: 32.3%;
+        height: auto;
+    }
+
+    nav.sidebar .navbar-collapse {
+        width: 40%;
+    }
+
+    .pet-places-wrp {
+        display: flex;
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .pet-places-in {
+        width: 48.9%;
+    }
+
+    .left-side,
+    .right-side {
+        width: 90%;
+    }
+
+    #delete-chat-popup .modal-dialog {
+        max-width: 350px;
+    }
+
+    .my-events-wrp .my-events-info {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .my-events-wrp .my-events-info .my-events-info-left,
+    .my-events-wrp .my-events-info .my-events-info-right {
+        width: 100%;
+    }
+
+    .my-events-wrp .my-events-info .my-events-info-right p {
+        justify-content: flex-start;
+    }
+
+    .my-events-in {
+        width: 48.5%;
+    }
+}
+
+@media only screen and (min-width:768px) and (max-width:799px) {
+    .medium-modal .modal-dialog {
+        max-width: 550px;
+    }
+
+    .login-flow-wrp .row .login-flow-col.w-65 {
+        width: 55%;
+    }
+
+    .login-flow-wrp .row .login-flow-col.w-35 {
+        width: 45%;
+    }
+
+    .login-flow-scroll {
+        padding-right: 1rem;
+    }
+
+    .login-flow-data {
+        height: auto;
+
+        h1 {
+            font-size: 26px;
+        }
+    }
+
+    .login-flow-wrp.forgot-password-wrp .login-flow-data {
+        height: 100%;
+    }
+
+    .login-flow-wrp.forgot-password-wrp .login-flow-scroll {
+        padding-right: 0rem;
+    }
+
+    .login-flow-data form input.primary-cta {
+        margin-top: 15px;
+    }
+
+    a.back-icon {
+        top: 0rem;
+        right: 0rem;
+    }
+
+    .input-field-code-in {
+        width: 50px;
+        height: 50px;
+    }
+
+    #account-created-success .modal-body {
+        padding: 3rem 1rem;
+    }
+
+    main.page-wrp {
+        height: auto;
+        flex-direction: column;
+        padding: .6rem !important;
+        gap: 10px;
+    }
+
+    nav.sidebar {
+        width: 100%;
+        height: auto;
+        padding: .5rem;
+        border-radius: 10px;
+    }
+
+    section.page-in {
+        width: calc(100% - 0px);
+        height: auto;
+        border-radius: 10px;
+        padding: 0.5rem;
+        overflow: auto;
+    }
+
+    header.page-head {
+        padding: 0.5rem;
+        border-radius: 10px;
+    }
+
+    header.page-head .logo {
+        width: 140px;
+    }
+
+    .head-right-sec {
+        gap: 8px;
+    }
+
+    .post-head {
+        padding: .5rem;
+        flex-wrap: wrap;
+    }
+
+    .navbar-collapse.offcanvas.offcanvas-end .offcanvas-header {
+        width: 100%;
+        justify-content: flex-end;
+        padding: 0;
+    }
+
+    nav.sidebar .navbar-collapse .navbar-nav {
+        padding-right: 0;
+    }
+
+    .navbar-collapse.offcanvas.offcanvas-end .offcanvas-header button.btn-close {
+        filter: invert(0.7);
+        opacity: 1;
+    }
+
+    .post-profile {
+        width: 45px;
+        height: 45px;
+    }
+
+    button.post-field {
+        width: calc(100% - 120px);
+        height: 45px;
+        font-size: 14px;
+    }
+
+    button.post-btn {
+        width: 45px;
+        height: 45px;
+        padding: 9px;
+    }
+
+    .post-top-info {
+        align-items: baseline;
+        padding: 0.8rem;
+        gap: 8px;
+        flex-wrap: wrap;
+    }
+
+    .post-top-data p {
+        font-size: 14px;
+        gap: 10px;
+    }
+
+    .post-top-pro a img {
+        width: 42px;
+        height: 42px;
+    }
+
+    .post-top-pro a img.petpro {
+        margin-left: -15px;
+        margin-bottom: -15px;
+    }
+
+    .post-media .carousel {
+        height: 230px;
+    }
+
+    .post-footer {
+        padding: .8rem;
+
+        ul {
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+    }
+
+    .utility-icon {
+        width: 22px;
+    }
+
+    .btn-grp {
+        flex-wrap: wrap;
+    }
+
+    section.content-wrp.home-page .row {
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    section.content-wrp.home-page .row>* {
+        padding-left: 0;
+        padding-right: 0;
+    }
+
+    .choose-pet label,
+    .choose-pet button.add-pet {
+        width: 17.6%;
+        height: 105px;
+    }
+
+    .upload-media-grid-in {
+        width: 79px;
+        height: 79px;
+    }
+
+    .daterangepicker {
+        width: auto;
+    }
+
+    .custom-play-button {
+        width: 40px;
+        height: 40px;
+    }
+
+    .notifi-data {
+        gap: 10px;
+    }
+
+    .notifi-info p {
+        font-size: 14px;
+    }
+
+    .notifi-right button.notifi-right-cta {
+        height: 32px;
+        padding: 0 0.8rem;
+        font-size: 14px;
+    }
+
+    .notifi-right-post {
+        width: 40px;
+        height: 40px;
+        margin-left: auto;
+    }
+
+    .small-modal .modal-body h1 {
+        font-size: 20px;
+    }
+
+    .small-modal .modal-body p {
+        font-size: 16px;
+    }
+
+    #edit-post-popup .btn-grp input {
+        width: 50%;
+    }
+
+    .my-events-info-left,
+    .my-events-info-right {
+        width: 50%;
+    }
+
+    .my-events-info-right p {
+        justify-content: flex-end;
+    }
+
+    .discover-filter ul {
+        gap: 8px;
+    }
+
+    .discover-filter ul li button.nav-link {
+        padding: 0.6rem 0.4rem;
+    }
+
+    .my-events-in a.primary-cta {
+        padding: 0;
+    }
+
+    .my-events-image {
+        height: 180px;
+    }
+
+    .data-page {
+        padding: .8rem;
+    }
+
+    .my-events-wrp ul {
+        flex-wrap: nowrap;
+    }
+
+    .my-events-wrp ul#pills-tab li.nav-item {
+        min-width: 50%;
+    }
+
+    .messages-page-wrp {
+        flex-wrap: nowrap;
+        gap: 10px;
+        height: calc(100% - 0px);
+    }
+
+    .messenger-wrp {
+        width: 50%;
+    }
+
+    .messenger-usr-pro {
+        width: 40px;
+        height: 40px;
+    }
+
+    .messenger-inbox {
+        width: 50%;
+    }
+
+    .inbox-head-pro {
+        width: 40px;
+        height: 40px;
+    }
+
+    .messages-inbox-grp {
+        padding: 1rem 0.5rem 7rem 0.5rem;
+    }
+
+    .left-side .chat {
+        width: calc(100% - 60px);
+    }
+
+    .left-side .pro-stat {
+        width: 40px;
+        height: 40px;
+    }
+
+    .post-or-media {
+        width: 100%;
+        padding: .8rem;
+    }
+
+    .messages-type-send {
+        padding: 0;
+    }
+
+    .post-or-media-in {
+        height: auto;
+    }
+
+    .event-pro-wrp {
+        padding: 0.5rem;
+    }
+
+    .top-providers-card {
+        width: 48.5%;
+    }
+
+    .top-providers-info-tags {
+        flex-wrap: wrap;
+    }
+
+    .pet-and-profile-wrp {
+        flex-wrap: wrap;
+        padding: .8rem;
+    }
+
+    .pet-sec {
+        width: 50%;
+    }
+
+    .pet-sec-image {
+        width: 80px;
+        height: 80px;
+    }
+
+    .pet-sec-info {
+        width: calc(100% - 95px);
+        align-items: flex-start;
+        gap: 6px;
+    }
+
+    .pet-sec-info .tags {
+        justify-content: center;
+    }
+
+    .profile-sec {
+        width: 50%;
+    }
+
+    .profile-sec .btn-grp {
+        gap: 10px;
+        justify-content: flex-end;
+        width: 100%;
+        flex-wrap: nowrap;
+    }
+
+    .profile-sec .btn-grp input,
+    .profile-sec .btn-grp a {
+        min-width: auto;
+        width: 100px !important;
+        padding: 0;
+        font-size: 14px;
+    }
+
+    .own-profile-wrp {
+        padding: .8rem;
+    }
+
+    section.discover-page .data-page {
+        padding: .8rem;
+    }
+
+    .my-events-info-right p {
+        img {
+            width: 15px;
+        }
+
+        i {
+            font-size: 18px;
+        }
+    }
+
+    .btn-grp input,
+    .btn-grp a {
+        width: 50% !important;
+        padding: 0 1rem;
+    }
+
+    button.add-pet {
+        padding: 0;
+
+        img {
+            width: 50%;
+        }
+    }
+
+    .saved-post-in {
+        width: 32.3%;
+        height: auto;
+    }
+
+    nav.sidebar .navbar-collapse {
+        width: 40%;
+    }
+
+    .pet-places-wrp {
+        display: flex;
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .pet-places-in {
+        width: 48.9%;
+    }
+
+    .left-side,
+    .right-side {
+        width: 90%;
+    }
+
+    #delete-chat-popup .modal-dialog {
+        max-width: 350px;
+    }
+
+    .my-events-wrp .my-events-info {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .my-events-wrp .my-events-info .my-events-info-left,
+    .my-events-wrp .my-events-info .my-events-info-right {
+        width: 100%;
+    }
+
+    .my-events-wrp .my-events-info .my-events-info-right p {
+        justify-content: flex-start;
+    }
+
+    .my-events-in {
+        width: 48.5%;
+    }
+
+}
+
+@media only screen and (min-width:480px) and (max-width:767px) {
+    .login-flow-wrp {
+        height: auto;
+
+        .row {
+            width: auto;
+            height: auto;
+        }
+
+        .login-flow-col {
+            width: 100%;
+            height: auto;
+        }
+    }
+
+    .login-flow-image {
+        height: auto;
+    }
+
+    .login-flow-scroll {
+        height: auto;
+    }
+
+    .login-flow-data {
+        height: auto;
+
+        h1 {
+            font-size: 26px;
+        }
+    }
+
+    .login-flow-wrp.forgot-password-wrp .login-flow-data {
+        padding-top: 1.5rem;
+    }
+
+    .login-flow-data form input.primary-cta {
+        margin-top: 15px;
+    }
+
+    a.back-icon {
+        position: relative;
+        top: 0rem;
+        right: 0rem;
+        margin-left: auto;
+        margin-bottom: 1.5rem;
+    }
+
+    .input-field-code-in {
+        width: 50px;
+        height: 50px;
+    }
+
+    #account-created-success .modal-body {
+        padding: 3rem 1rem;
+    }
+
+    main.page-wrp {
+        height: auto;
+        flex-direction: column;
+        padding: .6rem !important;
+        gap: 10px;
+    }
+
+    nav.sidebar {
+        width: 100%;
+        height: auto;
+        padding: .5rem;
+        border-radius: 10px;
+    }
+
+    section.page-in {
+        width: calc(100% - 0px);
+        height: auto;
+        border-radius: 10px;
+        padding: 0.5rem;
+        overflow: auto;
+    }
+
+    header.page-head {
+        padding: 0.5rem;
+        border-radius: 10px;
+    }
+
+    header.page-head .logo {
+        width: 140px;
+    }
+
+    .head-right-sec {
+        gap: 8px;
+    }
+
+    .settings-dropdown,
+    .notifi-dropdown {
+        width: calc(100vw - 4.5vw);
+    }
+
+    .post-head {
+        padding: .5rem;
+        flex-wrap: wrap;
+    }
+
+    .navbar-collapse.offcanvas.offcanvas-end .offcanvas-header {
+        width: 100%;
+        justify-content: flex-end;
+        padding: 0;
+    }
+
+    nav.sidebar .navbar-collapse .navbar-nav {
+        padding-right: 0;
+    }
+
+    .navbar-collapse.offcanvas.offcanvas-end .offcanvas-header button.btn-close {
+        filter: invert(0.7);
+        opacity: 1;
+    }
+
+    .post-profile {
+        width: 45px;
+        height: 45px;
+    }
+
+    button.post-field {
+        width: calc(100% - 120px);
+        height: 45px;
+        font-size: 14px;
+    }
+
+    button.post-btn {
+        width: 45px;
+        height: 45px;
+        padding: 9px;
+    }
+
+    .post-top-info {
+        align-items: baseline;
+        padding: 0.8rem;
+        gap: 8px;
+        flex-wrap: wrap;
+    }
+
+    .post-top-data p {
+        font-size: 14px;
+        gap: 10px;
+    }
+
+    .post-top-pro a img {
+        width: 42px;
+        height: 42px;
+    }
+
+    .post-top-pro a img.petpro {
+        margin-left: -15px;
+        margin-bottom: -15px;
+    }
+
+    .post-media .carousel {
+        height: 230px;
+    }
+
+    .post-footer {
+        padding: .8rem;
+
+        ul {
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+    }
+
+    .utility-icon {
+        width: 22px;
+    }
+
+    .btn-grp {
+        flex-wrap: wrap;
+    }
+
+    section.content-wrp.home-page .row {
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    section.content-wrp.home-page .row>* {
+        padding-left: 0;
+        padding-right: 0;
+    }
+
+    .choose-pet label,
+    .choose-pet button.add-pet {
+        width: 30.9%;
+    }
+
+    .upload-media-grid-in {
+        width: 79px;
+        height: 79px;
+    }
+
+    .daterangepicker {
+        width: auto;
+    }
+
+    .custom-play-button {
+        width: 40px;
+        height: 40px;
+    }
+
+    .notifi-data {
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+
+    .notifi-info p {
+        font-size: 14px;
+    }
+
+    .notifi-right button.notifi-right-cta {
+        height: 32px;
+        padding: 0 0.8rem;
+        font-size: 14px;
+    }
+
+    .notifi-right-post {
+        width: 40px;
+        height: 40px;
+    }
+
+    .small-modal .modal-body h1 {
+        font-size: 20px;
+    }
+
+    .small-modal .modal-body p {
+        font-size: 16px;
+    }
+
+    #edit-post-popup .btn-grp input {
+        width: 50%;
+    }
+
+    .my-events-info {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .my-events-info-left,
+    .my-events-info-right {
+        width: 100%;
+    }
+
+    .my-events-info-right p {
+        justify-content: flex-start;
+    }
+
+    .discover-filter ul {
+        gap: 8px;
+    }
+
+    .discover-filter ul li button.nav-link {
+        padding: 0.6rem 0.4rem;
+    }
+
+    .pet-places-in {
+        margin-bottom: 15px;
+    }
+
+    .my-events-in a.primary-cta {
+        padding: 0;
+    }
+
+    .my-events-image {
+        height: 180px;
+    }
+
+    .data-page {
+        padding: .8rem;
+    }
+
+    .my-events-wrp ul {
+        flex-wrap: nowrap;
+    }
+
+    .my-events-wrp ul#pills-tab li.nav-item {
+        min-width: 50%;
+    }
+
+    .messages-page-wrp {
+        flex-wrap: wrap;
+        gap: 0px;
+        height: calc(100% - 0px);
+    }
+
+    .messenger-wrp {
+        width: 100%;
+    }
+
+    .messenger-usr-pro {
+        width: 40px;
+        height: 40px;
+    }
+
+    .messenger-inbox {
+        width: 100%;
+        margin-top: 1rem;
+    }
+
+    .inbox-head-pro {
+        width: 40px;
+        height: 40px;
+    }
+
+    .messages-inbox-grp {
+        padding: 1rem 0.5rem 7rem 0.5rem;
+    }
+
+    .left-side .chat {
+        width: calc(100% - 60px);
+    }
+
+    .left-side .pro-stat {
+        width: 40px;
+        height: 40px;
+    }
+
+    .post-or-media {
+        width: 100%;
+        padding: .8rem;
+    }
+
+    .messages-type-send {
+        padding: 0;
+    }
+
+    .post-or-media-in {
+        height: auto;
+    }
+
+    .event-pro-wrp {
+        padding: 0.5rem;
+    }
+
+    .top-providers-card {
+        width: 100%;
+    }
+
+    .top-providers-info-tags {
+        flex-wrap: wrap;
+    }
+
+    .pet-and-profile-wrp {
+        flex-wrap: wrap;
+        padding: .8rem;
+    }
+
+    .pet-sec {
+        width: 100%;
+        flex-direction: column;
+        margin-bottom: 1rem;
+    }
+
+    .pet-sec-image {
+        width: 80px;
+        height: 80px;
+    }
+
+    .pet-sec-info {
+        width: calc(100% - 0px);
+        text-align: center;
+    }
+
+    .pet-sec-info .tags {
+        justify-content: center;
+    }
+
+    .profile-sec {
+        width: 100%;
+    }
+
+    .profile-sec .btn-grp {
+        gap: 10px;
+        justify-content: center;
+        width: 100%;
+        flex-wrap: nowrap;
+    }
+
+    .profile-sec .btn-grp input,
+    .profile-sec .btn-grp a {
+        min-width: max-content;
+        width: -webkit-fill-available;
+        padding: 0;
+        font-size: 14px;
+    }
+
+    .own-profile-wrp {
+        padding: .8rem;
+    }
+
+    section.discover-page .data-page {
+        padding: 0.4rem;
+    }
+
+    .my-events-info-right p {
+        img {
+            width: 15px;
+        }
+
+        i {
+            font-size: 18px;
+        }
+    }
+
+    .btn-grp input,
+    .btn-grp a {
+        width: 50% !important;
+        padding: 0 1rem;
+    }
+
+    button.add-pet {
+        img {
+            width: 50%;
+        }
+    }
+
+    .saved-post-in {
+        width: 48.7%;
+        height: auto;
+    }
+
+    nav.sidebar .navbar-collapse {
+        width: 70%;
+    }
+
+    .my-events-in {
+        width: 100%;
+    }
+}
+
+@media only screen and (min-width:390px) and (max-width:479px) {
+    .login-flow-wrp {
+        height: auto;
+
+        .row {
+            width: auto;
+            height: auto;
+        }
+
+        .login-flow-col {
+            width: 100%;
+            height: auto;
+        }
+    }
+
+    .login-flow-image {
+        height: auto;
+    }
+
+    .login-flow-scroll {
+        height: auto;
+    }
+
+    .login-flow-data {
+        height: auto;
+
+        h1 {
+            font-size: 26px;
+        }
+    }
+
+    .login-flow-wrp.forgot-password-wrp .login-flow-data {
+        padding-top: 1.5rem;
+    }
+
+    .login-flow-data form input.primary-cta {
+        margin-top: 15px;
+    }
+
+    a.back-icon {
+        position: relative;
+        top: 0rem;
+        right: 0rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .input-field-code-in {
+        width: 50px;
+        height: 50px;
+    }
+
+    #account-created-success .modal-body {
+        padding: 3rem 1rem;
+    }
+
+    main.page-wrp {
+        height: auto;
+        flex-direction: column;
+        padding: .6rem !important;
+        gap: 10px;
+    }
+
+    nav.sidebar {
+        width: 100%;
+        height: auto;
+        padding: .5rem;
+        border-radius: 10px;
+    }
+
+    section.page-in {
+        width: calc(100% - 0px);
+        height: auto;
+        border-radius: 10px;
+        padding: 0.5rem;
+        overflow: auto;
+    }
+
+    header.page-head {
+        padding: 0.5rem;
+        border-radius: 10px;
+    }
+
+    header.page-head .logo {
+        width: 140px;
+    }
+
+    .head-right-sec {
+        gap: 8px;
+    }
+
+    .settings-dropdown,
+    .notifi-dropdown {
+        width: calc(100vw - 6vw);
+    }
+
+    .post-head {
+        padding: .5rem;
+        flex-wrap: wrap;
+    }
+
+    .navbar-collapse.offcanvas.offcanvas-end .offcanvas-header {
+        width: 100%;
+        justify-content: flex-end;
+        padding: 0;
+    }
+
+    nav.sidebar .navbar-collapse .navbar-nav {
+        padding-right: 0;
+    }
+
+    .navbar-collapse.offcanvas.offcanvas-end .offcanvas-header button.btn-close {
+        filter: invert(0.7);
+        opacity: 1;
+    }
+
+    .post-profile {
+        width: 45px;
+        height: 45px;
+    }
+
+    button.post-field {
+        width: calc(100% - 120px);
+        height: 45px;
+        font-size: 14px;
+    }
+
+    button.post-btn {
+        width: 45px;
+        height: 45px;
+        padding: 9px;
+    }
+
+    .post-top-info {
+        align-items: baseline;
+        padding: 0.5rem;
+        gap: 8px;
+        flex-wrap: wrap;
+    }
+
+    .post-top-data p {
+        font-size: 14px;
+        gap: 10px;
+    }
+
+    .post-top-pro a img {
+        width: 42px;
+        height: 42px;
+    }
+
+    .post-top-pro a img.petpro {
+        margin-left: -15px;
+        margin-bottom: -15px;
+    }
+
+    .post-media .carousel {
+        height: 150px;
+    }
+
+    .post-footer {
+        padding: .5rem;
+
+        ul {
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+    }
+
+    .utility-icon {
+        width: 22px;
+    }
+
+    .btn-grp {
+        flex-wrap: wrap;
+    }
+
+    section.content-wrp.home-page .row {
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    section.content-wrp.home-page .row>* {
+        padding-left: 0;
+        padding-right: 0;
+    }
+
+    .choose-pet label,
+    .choose-pet button.add-pet {
+        width: 47.5%;
+    }
+
+    .upload-media-grid-in {
+        width: 79px;
+        height: 79px;
+    }
+
+    .daterangepicker {
+        width: auto;
+    }
+
+    .custom-play-button {
+        width: 40px;
+        height: 40px;
+    }
+
+    .notifi-data {
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+
+    .notifi-info p {
+        font-size: 14px;
+    }
+
+    .notifi-right button.notifi-right-cta {
+        height: 32px;
+        padding: 0 0.8rem;
+        font-size: 14px;
+    }
+
+    .notifi-right-post {
+        width: 40px;
+        height: 40px;
+    }
+
+    .small-modal .modal-body h1 {
+        font-size: 20px;
+    }
+
+    .small-modal .modal-body p {
+        font-size: 16px;
+    }
+
+    #edit-post-popup .btn-grp input {
+        width: 50%;
+    }
+
+    .my-events-info {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .my-events-info-left,
+    .my-events-info-right {
+        width: 100%;
+    }
+
+    .my-events-info-right p {
+        justify-content: flex-start;
+    }
+
+    .discover-filter ul {
+        gap: 8px;
+    }
+
+    .discover-filter ul li button.nav-link {
+        padding: 0.6rem 0.4rem;
+    }
+
+    .pet-places-in {
+        margin-bottom: 15px;
+    }
+
+    .my-events-in a.primary-cta {
+        padding: 0;
+    }
+
+    .my-events-image {
+        height: 180px;
+    }
+
+    .data-page {
+        padding: .8rem;
+    }
+
+    .my-events-wrp ul {
+        flex-wrap: nowrap;
+    }
+
+    .my-events-wrp ul#pills-tab li.nav-item {
+        min-width: 50%;
+    }
+
+    .messages-page-wrp {
+        flex-wrap: wrap;
+        gap: 0px;
+        height: calc(100% - 0px);
+    }
+
+    .messenger-wrp {
+        width: 100%;
+    }
+
+    .messenger-usr-pro {
+        width: 40px;
+        height: 40px;
+    }
+
+    .messenger-inbox {
+        width: 100%;
+        margin-top: 1rem;
+    }
+
+    .inbox-head-pro {
+        width: 40px;
+        height: 40px;
+    }
+
+    .messages-inbox-grp {
+        padding: 1rem 0.5rem 7rem 0.5rem;
+    }
+
+    .left-side,
+    .right-side {
+        width: 100%;
+    }
+
+    .left-side .chat {
+        width: calc(100% - 60px);
+    }
+
+    .left-side .pro-stat {
+        width: 40px;
+        height: 40px;
+    }
+
+    .post-or-media {
+        width: 100%;
+        padding: .8rem;
+    }
+
+    .messages-type-send {
+        padding: 0;
+    }
+
+    .post-or-media-in {
+        height: auto;
+    }
+
+    .event-pro-wrp {
+        padding: 0.5rem;
+    }
+
+    .top-providers-card {
+        width: 100%;
+    }
+
+    .top-providers-info-tags {
+        flex-wrap: wrap;
+    }
+
+    .pet-and-profile-wrp {
+        flex-wrap: wrap;
+        padding: .8rem;
+    }
+
+    .pet-sec {
+        width: 100%;
+        flex-direction: column;
+        margin-bottom: 1rem;
+    }
+
+    .pet-sec-image {
+        width: 80px;
+        height: 80px;
+    }
+
+    .pet-sec-info {
+        width: calc(100% - 0px);
+        text-align: center;
+    }
+
+    .pet-sec-info .tags {
+        justify-content: center;
+    }
+
+    .profile-sec {
+        width: 100%;
+    }
+
+    .profile-sec .btn-grp {
+        gap: 10px;
+        justify-content: center;
+        width: 100%;
+        flex-wrap: nowrap;
+    }
+
+    .profile-sec .btn-grp input,
+    .profile-sec .btn-grp a {
+        min-width: max-content;
+        width: -webkit-fill-available;
+        padding: 0;
+        font-size: 14px;
+    }
+
+    .own-profile-wrp {
+        padding: .8rem;
+    }
+
+    section.discover-page .data-page {
+        padding: 0.4rem;
+    }
+
+    .my-events-info-right p {
+        img {
+            width: 15px;
+        }
+
+        i {
+            font-size: 18px;
+        }
+    }
+
+    .btn-grp input,
+    .btn-grp a {
+        width: 50% !important;
+        padding: 0 1rem;
+    }
+
+    button.add-pet {
+        img {
+            width: 50%;
+        }
+    }
+
+    .saved-post-in {
+        width: 100%;
+        height: auto;
+    }
+
+    nav.sidebar .navbar-collapse {
+        width: 70%;
+    }
+
+    .my-events-in {
+        width: 100%;
+    }
+}
+
+@media only screen and (min-width:360px) and (max-width:389px) {
+    .login-flow-wrp {
+        height: auto;
+
+        .row {
+            width: auto;
+            height: auto;
+        }
+
+        .login-flow-col {
+            width: 100%;
+            height: auto;
+        }
+    }
+
+    .login-flow-image {
+        height: auto;
+    }
+
+    .login-flow-scroll {
+        height: auto;
+    }
+
+    .login-flow-data {
+        height: auto;
+
+        h1 {
+            font-size: 26px;
+        }
+    }
+
+    .login-flow-wrp.forgot-password-wrp .login-flow-data {
+        padding-top: 1.5rem;
+    }
+
+    .login-flow-data form input.primary-cta {
+        margin-top: 15px;
+    }
+
+    a.back-icon {
+        position: relative;
+        top: 0rem;
+        right: 0rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .input-field-code-in {
+        width: 50px;
+        height: 50px;
+    }
+
+    #account-created-success .modal-body {
+        padding: 3rem 1rem;
+    }
+
+    main.page-wrp {
+        height: auto;
+        flex-direction: column;
+        padding: .6rem !important;
+        gap: 10px;
+    }
+
+    nav.sidebar {
+        width: 100%;
+        height: auto;
+        padding: .5rem;
+        border-radius: 10px;
+    }
+
+    section.page-in {
+        width: calc(100% - 0px);
+        height: auto;
+        border-radius: 10px;
+        padding: 0.5rem;
+        overflow: auto;
+    }
+
+    header.page-head {
+        padding: 0.5rem;
+        border-radius: 10px;
+    }
+
+    header.page-head .logo {
+        width: 140px;
+    }
+
+    .head-right-sec {
+        gap: 8px;
+    }
+
+    .settings-dropdown,
+    .notifi-dropdown {
+        width: calc(100vw - 6vw);
+    }
+
+    .post-head {
+        padding: .5rem;
+        flex-wrap: wrap;
+    }
+
+    .navbar-collapse.offcanvas.offcanvas-end .offcanvas-header {
+        width: 100%;
+        justify-content: flex-end;
+        padding: 0;
+    }
+
+    nav.sidebar .navbar-collapse .navbar-nav {
+        padding-right: 0;
+    }
+
+    .navbar-collapse.offcanvas.offcanvas-end .offcanvas-header button.btn-close {
+        filter: invert(0.7);
+        opacity: 1;
+    }
+
+    .post-profile {
+        width: 45px;
+        height: 45px;
+    }
+
+    button.post-field {
+        width: calc(100% - 60px);
+        height: 45px;
+        font-size: 14px;
+    }
+
+    button.post-btn {
+        width: 100%;
+        height: 45px;
+        padding: 8px;
+    }
+
+    .post-top-info {
+        align-items: baseline;
+        padding: 0.5rem;
+        gap: 8px;
+        flex-wrap: wrap;
+    }
+
+    .post-top-data p {
+        font-size: 14px;
+        gap: 7px;
+    }
+
+    .post-top-pro a img {
+        width: 55px;
+        height: 55px;
+    }
+
+    .post-top-pro a img.petpro {
+        margin-left: -15px;
+        margin-bottom: -15px;
+    }
+
+    .post-media .carousel {
+        height: 150px;
+    }
+
+    .post-footer {
+        padding: .5rem;
+
+        ul {
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+    }
+
+    .utility-icon {
+        width: 22px;
+    }
+
+    .btn-grp {
+        flex-wrap: wrap;
+    }
+
+    section.content-wrp.home-page .row {
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    section.content-wrp.home-page .row>* {
+        padding-left: 0;
+        padding-right: 0;
+    }
+
+    .choose-pet label,
+    .choose-pet button.add-pet {
+        width: 47.5%;
+    }
+
+    .upload-media-grid-in {
+        width: 79px;
+        height: 79px;
+    }
+
+    .daterangepicker {
+        width: auto;
+    }
+
+    .custom-play-button {
+        width: 40px;
+        height: 40px;
+    }
+
+    .notifi-data {
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+
+    .notifi-info p {
+        font-size: 14px;
+    }
+
+    .notifi-right button.notifi-right-cta {
+        height: 32px;
+        padding: 0 0.8rem;
+        font-size: 14px;
+    }
+
+    .notifi-right-post {
+        width: 40px;
+        height: 40px;
+    }
+
+    .small-modal .modal-body h1 {
+        font-size: 20px;
+    }
+
+    .small-modal .modal-body p {
+        font-size: 16px;
+    }
+
+    #edit-post-popup .btn-grp input {
+        width: 50%;
+    }
+
+    .my-events-info {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .my-events-info-left,
+    .my-events-info-right {
+        width: 100%;
+    }
+
+    .my-events-info-right p {
+        justify-content: flex-start;
+    }
+
+    .discover-filter ul {
+        gap: 8px;
+    }
+
+    .discover-filter ul li button.nav-link {
+        padding: 0.6rem 0.4rem;
+    }
+
+    .pet-places-in {
+        margin-bottom: 15px;
+    }
+
+    .my-events-in a.primary-cta {
+        padding: 0;
+    }
+
+    .my-events-image {
+        height: 120px;
+    }
+
+    .data-page {
+        padding: .8rem;
+    }
+
+    .my-events-wrp ul {
+        flex-wrap: nowrap;
+    }
+
+    .my-events-wrp ul#pills-tab li.nav-item {
+        min-width: 50%;
+    }
+
+    .messages-page-wrp {
+        flex-wrap: wrap;
+        gap: 0px;
+        height: calc(100% - 0px);
+    }
+
+    .messenger-wrp {
+        width: 100%;
+    }
+
+    .messenger-usr-pro {
+        width: 40px;
+        height: 40px;
+    }
+
+    .messenger-inbox {
+        width: 100%;
+        margin-top: 1rem;
+    }
+
+    .inbox-head-pro {
+        width: 40px;
+        height: 40px;
+    }
+
+    .messages-inbox-grp {
+        padding: 1rem 0.5rem 7rem 0.5rem;
+    }
+
+    .left-side,
+    .right-side {
+        width: 100%;
+    }
+
+    .left-side .chat {
+        width: calc(100% - 60px);
+    }
+
+    .left-side .pro-stat {
+        width: 40px;
+        height: 40px;
+    }
+
+    .post-or-media {
+        width: 100%;
+        padding: .8rem;
+    }
+
+    .messages-type-send {
+        padding: 0;
+    }
+
+    .post-or-media-in {
+        height: auto;
+    }
+
+    .event-pro-wrp {
+        padding: 0.5rem;
+    }
+
+    .top-providers-card {
+        width: 100%;
+    }
+
+    .top-providers-info-tags {
+        flex-wrap: wrap;
+    }
+
+    .pet-and-profile-wrp {
+        flex-wrap: wrap;
+        padding: .8rem;
+    }
+
+    .pet-sec {
+        width: 100%;
+        flex-direction: column;
+        margin-bottom: 1rem;
+    }
+
+    .pet-sec-image {
+        width: 80px;
+        height: 80px;
+    }
+
+    .pet-sec-info {
+        width: calc(100% - 0px);
+        text-align: center;
+    }
+
+    .pet-sec-info .tags {
+        justify-content: center;
+    }
+
+    .profile-sec {
+        width: 100%;
+    }
+
+    .profile-sec .btn-grp {
+        gap: 10px;
+        justify-content: center;
+        width: 100%;
+        flex-wrap: nowrap;
+    }
+
+    .profile-sec .btn-grp input,
+    .profile-sec .btn-grp a {
+        min-width: max-content;
+        width: -webkit-fill-available;
+        padding: 0;
+        font-size: 14px;
+    }
+
+    .own-profile-wrp {
+        padding: .8rem;
+    }
+
+    section.discover-page .data-page {
+        padding: 0.4rem;
+    }
+
+    .my-events-info-right p {
+        img {
+            width: 15px;
+        }
+
+        i {
+            font-size: 18px;
+        }
+    }
+
+    .btn-grp input,
+    .btn-grp a {
+        width: 50% !important;
+        padding: 0 1rem;
+    }
+
+    button.add-pet {
+        img {
+            width: 50%;
+        }
+    }
+
+    .saved-post-in {
+        width: 100%;
+        height: auto;
+    }
+
+    .my-events-in {
+        width: 100%;
+    }
+}
+
+@media only screen and (min-width:320px) and (max-width:359px) {
+
+    .login-flow-wrp {
+        height: auto;
+
+        .row {
+            width: auto;
+            height: auto;
+        }
+
+        .login-flow-col {
+            width: 100%;
+            height: auto;
+        }
+    }
+
+    .login-flow-image {
+        height: auto;
+    }
+
+    .login-flow-scroll {
+        height: auto;
+    }
+
+    .login-flow-data {
+        height: auto;
+
+        h1 {
+            font-size: 26px;
+        }
+    }
+
+    .login-flow-wrp.forgot-password-wrp .login-flow-data {
+        padding-top: 1.5rem;
+    }
+
+    .login-flow-data form input.primary-cta {
+        margin-top: 15px;
+    }
+
+    a.back-icon {
+        position: relative;
+        top: 0rem;
+        right: 0rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .input-field-code-in {
+        width: 50px;
+        height: 50px;
+    }
+
+    #account-created-success .modal-body {
+        padding: 3rem 1rem;
+    }
+
+    main.page-wrp {
+        height: auto;
+        flex-direction: column;
+        padding: .6rem !important;
+        gap: 10px;
+    }
+
+    nav.sidebar {
+        width: 100%;
+        height: auto;
+        padding: .5rem;
+        border-radius: 10px;
+    }
+
+    section.page-in {
+        width: calc(100% - 0px);
+        height: auto;
+        border-radius: 10px;
+        padding: 0.5rem;
+        overflow: auto;
+    }
+
+    header.page-head {
+        padding: 0.5rem;
+        border-radius: 10px;
+    }
+
+    header.page-head .logo {
+        width: 140px;
+    }
+
+    .head-right-sec {
+        gap: 8px;
+    }
+
+    .settings-dropdown,
+    .notifi-dropdown {
+        width: 299px;
+    }
+
+    .post-head {
+        padding: .5rem;
+        flex-wrap: wrap;
+    }
+
+    .navbar-collapse.offcanvas.offcanvas-end .offcanvas-header {
+        width: 100%;
+        justify-content: flex-end;
+        padding: 0;
+    }
+
+    nav.sidebar .navbar-collapse .navbar-nav {
+        padding-right: 0;
+    }
+
+    .navbar-collapse.offcanvas.offcanvas-end .offcanvas-header button.btn-close {
+        filter: invert(0.7);
+        opacity: 1;
+    }
+
+    .post-profile {
+        width: 45px;
+        height: 45px;
+    }
+
+    button.post-field {
+        width: 204px;
+        height: 45px;
+        font-size: 14px;
+    }
+
+    button.post-btn {
+        width: 100%;
+        height: 45px;
+        padding: 8px;
+    }
+
+    .post-top-info {
+        align-items: baseline;
+        padding: 0.5rem;
+        gap: 8px;
+        flex-wrap: wrap;
+    }
+
+    .post-top-data p {
+        font-size: 14px;
+        gap: 5px 20px;
+    }
+
+    .post-top-pro a img {
+        width: 55px;
+        height: 55px;
+    }
+
+    .post-top-pro a img.petpro {
+        margin-left: -15px;
+        margin-bottom: -15px;
+    }
+
+    .post-media .carousel {
+        height: 150px;
+    }
+
+    .post-footer {
+        padding: .5rem;
+
+        ul {
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+    }
+
+    .utility-icon {
+        width: 22px;
+    }
+
+    .btn-grp {
+        flex-wrap: wrap;
+    }
+
+    section.content-wrp.home-page .row {
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    section.content-wrp.home-page .row>* {
+        padding-left: 0;
+        padding-right: 0;
+    }
+
+    .choose-pet label,
+    .choose-pet button.add-pet {
+        width: 126px;
+    }
+
+    .upload-media-grid-in {
+        width: 79px;
+        height: 79px;
+    }
+
+    .daterangepicker {
+        width: auto;
+    }
+
+    .custom-play-button {
+        width: 40px;
+        height: 40px;
+    }
+
+    .notifi-data {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .notifi-info {
+        width: 77%;
+
+        p {
+            font-size: 14px;
+        }
+    }
+
+    .notifi-right button.notifi-right-cta {
+        height: 32px;
+        padding: 0 0.8rem;
+        font-size: 14px;
+    }
+
+    .notifi-right-post {
+        width: 40px;
+        height: 40px;
+    }
+
+    .small-modal .modal-body h1 {
+        font-size: 20px;
+    }
+
+    .small-modal .modal-body p {
+        font-size: 16px;
+    }
+
+    #edit-post-popup .btn-grp input {
+        width: 100%;
+    }
+
+    .my-events-info {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .my-events-info-left,
+    .my-events-info-right {
+        width: 100%;
+    }
+
+    .my-events-info-right p {
+        justify-content: flex-start;
+    }
+
+    .discover-filter ul {
+        gap: 8px;
+    }
+
+    .discover-filter ul li button.nav-link {
+        padding: 0.6rem 0.4rem;
+    }
+
+    .pet-places-in {
+        margin-bottom: 15px;
+    }
+
+    .my-events-in a.primary-cta {
+        padding: 0;
+    }
+
+    .my-events-image {
+        height: 120px;
+    }
+
+    .data-page {
+        padding: .8rem;
+    }
+
+    .my-events-wrp ul {
+        flex-wrap: nowrap;
+    }
+
+    .my-events-wrp ul#pills-tab li.nav-item {
+        min-width: 50%;
+    }
+
+    .messages-page-wrp {
+        flex-wrap: wrap;
+        gap: 0px;
+        height: calc(100% - 0px);
+    }
+
+    .messenger-wrp {
+        width: 100%;
+    }
+
+    .messenger-usr-pro {
+        width: 40px;
+        height: 40px;
+    }
+
+    .messenger-inbox {
+        width: 100%;
+        margin-top: 1rem;
+    }
+
+    .inbox-head-pro {
+        width: 40px;
+        height: 40px;
+    }
+
+    .messages-inbox-grp {
+        padding: 1rem 0.5rem 7rem 0.5rem;
+    }
+
+    .left-side,
+    .right-side {
+        width: 100%;
+    }
+
+    .left-side .chat {
+        width: calc(100% - 60px);
+    }
+
+    .left-side .pro-stat {
+        width: 40px;
+        height: 40px;
+    }
+
+    .post-or-media {
+        width: 100%;
+        padding: .8rem;
+    }
+
+    .messages-type-send {
+        padding: 0;
+    }
+
+    .post-or-media-in {
+        height: auto;
+    }
+
+    .event-pro-wrp {
+        padding: 0.5rem;
+    }
+
+    .top-providers-card {
+        width: 100%;
+    }
+
+    .top-providers-info-tags {
+        flex-wrap: wrap;
+    }
+
+    .pet-and-profile-wrp {
+        flex-wrap: wrap;
+        padding: .8rem;
+    }
+
+    .pet-sec {
+        width: 100%;
+        flex-direction: column;
+        margin-bottom: 1rem;
+    }
+
+    .pet-sec-image {
+        width: 80px;
+        height: 80px;
+    }
+
+    .pet-sec-info {
+        width: calc(100% - 0px);
+        text-align: center;
+    }
+
+    .pet-sec-info .tags {
+        justify-content: center;
+    }
+
+    .profile-sec {
+        width: 100%;
+    }
+
+    .profile-sec .btn-grp {
+        gap: 10px;
+        justify-content: center;
+        width: 100%;
+        flex-wrap: nowrap;
+    }
+
+    .profile-sec .btn-grp input,
+    .profile-sec .btn-grp a {
+        min-width: max-content;
+        width: -webkit-fill-available;
+        padding: 0;
+        font-size: 14px;
+    }
+
+    .own-profile-wrp {
+        padding: .8rem;
+    }
+
+    section.discover-page .data-page {
+        padding: 0.4rem;
+    }
+
+    .my-events-info-right p {
+        img {
+            width: 15px;
+        }
+
+        i {
+            font-size: 18px;
+        }
+    }
+
+    .saved-post-in {
+        width: 100%;
+        height: auto;
+    }
+
+    .my-events-in {
+        width: 100%;
+    }
+}

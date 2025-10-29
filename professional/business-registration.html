@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Business Registration - SloDoggies</title>
+    <meta name="description" content="">
+
+    <link rel="icon" href="../fevicon.svg" type="image/svg+xml">
+
+    <!-- CSS -->
+    <link href="https://site-assets.fontawesome.com/releases/v6.5.2/css/all.css" rel="stylesheet">
+    <link href="../css/animation.css" rel="stylesheet">
+    <link href="../css/bootstrap.min.css" rel="stylesheet">
+    <link href="../css/style.css" rel="stylesheet">
+    <link href="../css/daterangepicker.css" rel="stylesheet">
+    <link href="../css/responsive.css" rel="stylesheet">
+    <!-- CSS -->
+</head>
+
+<body>
+
+    <main class="page-wrp">
+        <section class="page-in busines-reg">
+            <header class="page-head">
+                <div class="logo"><a href="../owner/home.html"><img src="../images/logo.svg" alt=""></a></div>
+            </header>
+
+            <section class="content-wrp account-privacy-pg">
+                <div class="row justify-content-center">
+                    <div class="col-lg-12">
+                        <div class="data-page business-reg-page">
+                            <h2><a href="create-account.html"><img src="../images/left-arrow.svg" class="bus-reg-left-arrow"></a>Business Registration</h2>
+                            <form action="#" method="post">
+                                <div class="row">
+                                    <div class="col-lg-6">
+                                        <label class="heading">Business name</label>
+                                        <input type="text" placeholder="Enter name" class="text-field">
+                                    </div>
+                                    <div class="col-lg-6">
+                                       <label class="heading">Email</label>
+                                       <input type="text" placeholder="Enter Email" class="text-field">
+                                    </div>
+                                    <div class="col-lg-6">
+                                       <label class="heading">Category</label>
+                                    <div class="category-input">
+                                      <input id="categoryInput" type="text" placeholder="Category name" class="text-field">
+                                      <a href="#" id="addBtn"><i class="fa-solid fa-check"></i></a>
+
+                                      <!-- Yahan badges append honge -->
+                                      <div id="badgeContainer" class="mt-2"></div>
+                                    </div>
+ 
+                                    </div>
+                                    <div class="col-lg-6">
+                                      <label class="heading">Location</label>
+                                      <input type="text" placeholder="Enter Location" class="text-field">  
+                                    </div>
+                                    <div class="col-lg-6">
+                                       <label class="heading">Website</label>
+                                       <input type="text" placeholder="URL" class="text-field"> 
+                                    </div>
+                                    <div class="col-lg-6">
+                                       <label class="heading">Contact Number</label>
+                                       <input type="text" placeholder="Enter Contact" class="text-field"> 
+                                    </div>
+                                    <div class="col-lg-12">
+                                        <label class="heading">Available Days/Hours</label>
+                                        <div class="avilable-days">
+
+                                          <input type="text" name="" value="" placeholder="Mon - Friday, 9 AM - 5PM" class="text-field" disabled> 
+                                          <a href="#"><img src="../images/tabler_calendar-time.svg"  alt=""></a> 
+                                        </div>
+                                        <div id="AvailableDays">
+                                         <div class="row mt-3">
+                                            <div class="col-lg-6">
+                                              <div class="form-check">
+                                                  <input class="form-check-input" type="checkbox" value="" id="flexCheckAll">
+                                                  <label class="form-check-label" for="flexCheckAll">
+                                                    All
+                                                  </label>
+                                                </div>  
+                                            </div>
+                                            <div class="col-lg-6">
+                                               <div class="form-check">
+                                                  <input class="form-check-input" type="checkbox" value="" id="flexCheckSunday">
+                                                  <label class="form-check-label" for="flexCheckSunday">
+                                                    Sunday
+                                                  </label>
+                                                </div> 
+                                            </div>
+                                            <div class="col-lg-6">
+                                                <div class="form-check">
+                                                  <input class="form-check-input" type="checkbox" value="" id="flexCheckMonday">
+                                                  <label class="form-check-label" for="flexCheckMonday">
+                                                    Monday
+                                                  </label>
+                                                </div>
+                                            </div>
+                                            <div class="col-lg-6">
+                                                <div class="form-check">
+                                                  <input class="form-check-input" type="checkbox" value="" id="flexCheckThursday">
+                                                  <label class="form-check-label" for="flexCheckThursday">
+                                                    Thursday
+                                                  </label>
+                                                </div>
+                                            </div>
+                                            <div class="col-lg-6">
+                                               <div class="form-check">
+                                                  <input class="form-check-input" type="checkbox" value="" id="flexCheckTuesday">
+                                                  <label class="form-check-label" for="flexCheckTuesday">
+                                                    Tuesday
+                                                  </label>
+                                                </div> 
+                                            </div>
+                                            <div class="col-lg-6">
+                                               <div class="form-check">
+                                                  <input class="form-check-input" type="checkbox" value="" id="flexCheckFriday">
+                                                  <label class="form-check-label" for="flexCheckFriday">
+                                                    Friday
+                                                  </label>
+                                                </div> 
+                                            </div>
+                                            <div class="col-lg-6">
+                                                <div class="form-check">
+                                                  <input class="form-check-input" type="checkbox" value="" id="flexCheckWednesday">
+                                                  <label class="form-check-label" for="flexCheckWednesday">
+                                                    Wednesday
+                                                  </label>
+                                                </div>
+                                            </div>
+                                            <div class="col-lg-6">
+                                                <div class="form-check">
+                                                  <input class="form-check-input" type="checkbox" value="" id="flexCheckSaturday">
+                                                  <label class="form-check-label" for="flexCheckSaturday">
+                                                    Saturday
+                                                  </label>
+                                                </div>
+                                            </div>
+                                            <div class="col-lg-6">
+                                               <label class="heading">From</label>
+                                               <input type="time" placeholder="" class="text-field"> 
+                                            </div>
+                                            <div class="col-lg-6">
+                                               <label class="heading">To</label> 
+                                               <input type="time" placeholder="" class="text-field">
+                                            </div>
+                                            <div class="col-lg-12 mt-3">
+                                                <div class="form-switch form-btn text-center">
+                                        <span>AM</span>
+                                        <input class="form-check-input ms-auto" checked="" type="checkbox" role="switch" id="flexSwitchCheckDefault">
+                                         <span>PM</span>
+                                    </div>
+                                            </div>
+                                        </div>   
+                                        </div>
+                                        
+
+                                    </div>
+                                    <div class="col-lg-6 mt-3">
+                                        <div class="upload-media-wrp">
+                                            <div class="row">
+                                               <div class="col-lg-8">
+                                                <span class="heading d-block">Upload Business Logo</span>
+                                                 <label>
+                                                <i class="fa-solid fa-arrow-up-from-bracket"></i>
+                                                <span>upload Here</span><input type="file" hidden="">
+                                              </label>  
+                                               </div>
+                                               <div class="col-lg-4">
+                                                  <div class="upload-media-grid">
+                                                    <div class="upload-media-grid-in upload-media-grid-out">
+                                                         <img src="../images/media/1.svg" class="w-100 h-100" alt="">
+                                                         <button class="remove"><i class="fa-solid fa-xmark"></i></button>
+                                                    </div>
+                                        </div> 
+                                               </div> 
+                                            </div>
+
+                                         
+                                    </div>
+                                 </div>
+                                <div class="col-lg-6 mt-3">
+                                  <div class="upload-media-wrp">
+                                            <div class="row">
+                                               <div class="col-lg-8">
+                                                <span class="heading d-block">Upload Business Logo</span>
+                                                 <label>
+                                                <i class="fa-solid fa-arrow-up-from-bracket"></i>
+                                                <span>upload Here</span><input type="file" hidden="">
+                                              </label>  
+                                               </div>
+                                               <div class="col-lg-4">
+                                                  <div class="upload-media-grid">
+                                                    <div class="upload-media-grid-in upload-media-grid-out">
+                                                         <img src="../images/media/1.svg" class="w-100 h-100" alt="">
+                                                         <button class="remove"><i class="fa-solid fa-xmark"></i></button>
+                                                    </div>
+                                        </div> 
+                                               </div> 
+                                            </div>
+
+                                         
+                                    </div>
+                                </div>
+                                <div class="col-lg-12 text-end my-4">
+                                  <a href="add-service.html" class="primary-cta w-25">Next Step</a>
+                                </div>
+                            
+                            </form>  
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </section>
+    </main>
+
+
+    <!-- LOGOUT-POPUP -->
+
+    <div class="modal fade small-modal" id="logout-popup" tabindex="-1" aria-labelledby="exampleModalLabel"
+        aria-hidden="false">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                <div class="modal-body text-center p-4">
+                    <img src="../images/logout_popup_icon.svg" alt="">
+                    <p class="mb-3">Are you sure you want to log out of your account?</p>
+                    <form action="../owner/login.html">
+                        <div class="btn-grp mt-4">
+                            <input type="button" value="Cancel" class="non-active-cta w-100" data-bs-dismiss="modal">
+                            <input type="submit" value="Logout" class="primary-cta w-100">
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- LOGOUT-POPUP -->
+
+
+
+    <!-- JS -->
+    <script src="../js/jquery.js"></script>
+    <script src="../js/bootstrap.bundle.min.js"></script>
+    <script src="../js/animation.js"></script>
+    <script src="../js/moment.min.js"></script>
+    <script src="../js/daterangepicker.min.js"></script>
+    <script src="../js/custom.js"></script>
+    <!-- JS -->
+</body>
+
+</html>

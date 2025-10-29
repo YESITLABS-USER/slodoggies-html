@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Select Plan - SloDoggies</title>
+    <meta name="description" content="">
+
+    <link rel="icon" href="../fevicon.svg" type="image/svg+xml">
+
+    <!-- CSS -->
+    <link href="https://site-assets.fontawesome.com/releases/v6.5.2/css/all.css" rel="stylesheet">
+    <link href="../css/animation.css" rel="stylesheet">
+    <link href="../css/bootstrap.min.css" rel="stylesheet">
+    <link href="../css/style.css" rel="stylesheet">
+    <link href="../css/daterangepicker.css" rel="stylesheet">
+    <link href="../css/responsive.css" rel="stylesheet">
+    <!-- CSS -->
+</head>
+
+<body>
+
+    <main class="page-wrp ps-0">
+        <nav class="navbar navbar-expand-lg sidebar">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup"
+                aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+                <h2>Menu</h2>
+                <div class="navbar-nav">
+                    <a class="nav-link" aria-current="page" href="../owner/home.html">
+                        <img src="../images/side_menu/home.svg" alt="">
+                        <img src="../images/side_menu/home_fill.svg" alt="" class="fill-icon">
+                        Home
+                    </a>
+                    <a class="nav-link" href="../owner/discover.html">
+                        <img src="../images/side_menu/discover.svg" alt="">
+                        <img src="../images/side_menu/discover_fill.svg" alt="" class="fill-icon">
+                        Discover
+                    </a>
+                    <a class="nav-link" href="../owner/messages.html">
+                        <img src="../images/side_menu/messages.svg" alt="">
+                        <img src="../images/side_menu/messages_fill.svg" alt="" class="fill-icon">
+                        Messages
+                    </a>
+                    <a class="nav-link" type="button" data-bs-target="#create-post-event-popup" data-bs-toggle="modal">
+                        <img src="../images/side_menu/create.svg" alt="">
+                        <img src="../images/side_menu/create_fill.svg" alt="" class="fill-icon">
+                        Create
+                    </a>
+                    <a class="nav-link" href="../professional/my-bussiness.html">
+                        <img src="../images/side_menu/services.svg" alt="">
+                        <img src="../images/side_menu/services_fill.svg" alt="" class="fill-icon">
+                        My Business
+                    </a>
+                    <a class="nav-link" href="../owner/my-profile.html">
+                        <img src="../images/side_menu/profile.svg" alt="">
+                        <img src="../images/side_menu/profile_fill.svg" alt="" class="fill-icon">
+                        Profile
+                    </a>
+                </div>
+            </div>
+        </nav>
+        <section class="page-in">
+            <header class="page-head">
+                <div class="logo"><a href="../owner/home.html"><img src="../images/logo.svg" alt=""></a></div>
+                <div class="head-right-sec">
+                    <div class="btn-wrp">
+                        <button type="button" class="dropdown-toggle head-cta" data-bs-toggle="dropdown"
+                            aria-expanded="false" data-bs-auto-close="outside"><img
+                                src="../images/head_notification.svg" alt=""></button>
+                        <div class="notifi-dropdown dropdown-menu dropdown-menu-end">
+                            <h3>Notifications</h3>
+                            <div class="notifi-list-scroll">
+                                <div class="notifi-list">
+                                    <h4>Yesterday</h4>
+                                    <div class="notifi-data">
+                                        <div class="notifi-profile">
+                                            <img src="../images/notifications_pro.svg" alt="" class="single-pro">
+                                            <!-- <img src="../images/notifications_pro.svg" alt="" class="more-pro"> -->
+                                        </div>
+                                        <div class="notifi-info">
+                                            <p>Follow <a href="#">roirin_femlivart2931ec</a> started following you.
+                                                <span class="days">1d</span>
+                                            </p>
+                                        </div>
+                                        <div class="notifi-right">
+                                            <!-- <div class="notifi-right-post">
+                                            <img src="../images/media/1.svg" alt="">
+                                        </div> -->
+                                            <button type="button" class="notifi-right-cta primary-cta">Follow</button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="notifi-list">
+                                    <h4>This Week</h4>
+                                    <div class="notifi-data">
+                                        <div class="notifi-profile">
+                                            <img src="../images/notifications_pro.svg" alt="" class="single-pro">
+                                            <!-- <img src="../images/notifications_pro.svg" alt="" class="more-pro"> -->
+                                        </div>
+                                        <div class="notifi-info">
+                                            <p>Follow <a href="#">imkirtzxzxza</a>, <a href="#">arus_xsoyal</a>
+                                                and others you know to see their photos and videos. <span
+                                                    class="days">1d</span></p>
+                                        </div>
+                                        <div class="notifi-right">
+                                            <!-- <div class="notifi-right-post">
+                                            <img src="../images/media/1.svg" alt="">
+                                        </div> -->
+                                            <!-- <button type="button" class="notifi-right-cta primary-cta">Follow</button> -->
+                                        </div>
+                                    </div>
+                                    <div class="notifi-data">
+                                        <div class="notifi-profile">
+                                            <img src="../images/notifications_pro.svg" alt="" class="single-pro">
+                                            <!-- <img src="../images/notifications_pro.svg" alt="" class="more-pro"> -->
+                                        </div>
+                                        <div class="notifi-info">
+                                            <p><a href="#">lorem_ipsum</a> is on Instagram. <a href="#">One_more_acc</a>
+                                                and 1 other follow them. <span class="days">3d</span></p>
+                                        </div>
+                                        <div class="notifi-right">
+                                            <!-- <div class="notifi-right-post">
+                                            <img src="../images/media/1.svg" alt="">
+                                        </div> -->
+                                            <button type="button" class="notifi-right-cta primary-cta">Follow</button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="notifi-list">
+                                    <h4>Earlier</h4>
+                                    <div class="notifi-data">
+                                        <div class="notifi-profile">
+                                            <img src="../images/notifications_pro.svg" alt="" class="single-pro">
+                                            <img src="../images/notifications_pro.svg" alt="" class="more-pro">
+                                        </div>
+                                        <div class="notifi-info">
+                                            <p><a href="#">brainmemind</a>, <a href="#">sarakbrl</a> and <a
+                                                    href="#">yashwant_chandel_</a> liked your reel. <span
+                                                    class="days">7w</span></p>
+                                        </div>
+                                        <div class="notifi-right">
+                                            <div class="notifi-right-post">
+                                                <img src="../images/media/1.svg" alt="">
+                                            </div>
+                                            <!-- <button type="button" class="notifi-right-cta primary-cta">Follow</button> -->
+                                        </div>
+                                    </div>
+                                    <div class="notifi-data">
+                                        <div class="notifi-profile">
+                                            <img src="../images/notifications_pro.svg" alt="" class="single-pro">
+                                            <img src="../images/notifications_pro.svg" alt="" class="more-pro">
+                                        </div>
+                                        <div class="notifi-info">
+                                            <p><a href="#">brainmemind</a>, <a href="#">sarakbrl</a> and <a
+                                                    href="#">yashwant_chandel_</a> liked your reel. <span
+                                                    class="days">7w</span></p>
+                                        </div>
+                                        <div class="notifi-right">
+                                            <div class="notifi-right-post">
+                                                <img src="../images/media/1.svg" alt="">
+                                            </div>
+                                            <!-- <button type="button" class="notifi-right-cta primary-cta">Follow</button> -->
+                                        </div>
+                                    </div>
+                                    <div class="notifi-data">
+                                        <div class="notifi-profile">
+                                            <img src="../images/notifications_pro.svg" alt="" class="single-pro">
+                                            <img src="../images/notifications_pro.svg" alt="" class="more-pro">
+                                        </div>
+                                        <div class="notifi-info">
+                                            <p><a href="#">brainmemind</a>, <a href="#">sarakbrl</a> and <a
+                                                    href="#">yashwant_chandel_</a> liked your reel. <span
+                                                    class="days">7w</span></p>
+                                        </div>
+                                        <div class="notifi-right">
+                                            <div class="notifi-right-post">
+                                                <img src="../images/media/1.svg" alt="">
+                                            </div>
+                                            <!-- <button type="button" class="notifi-right-cta primary-cta">Follow</button> -->
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="btn-wrp">
+                        <button type="button" class="dropdown-toggle head-cta" data-bs-toggle="dropdown"
+                            aria-expanded="false" data-bs-auto-close="outside"><img src="../images/head_settings.svg"
+                                alt=""></button>
+                        <div class="settings-dropdown dropdown-menu dropdown-menu-end">
+                            <h3>Settings</h3>
+                            <ul>
+                                <li><a href="saved-posts.html"><img src="../images/settings/1.svg" alt=""
+                                            class="icon">Saved Posts</a>
+                                </li>
+                                <li><a href="events.html"><img src="../images/settings/2.svg" alt=""
+                                            class="icon">Events</a></li>
+                                <li>
+                                    <div class="notification-toggle form-switch">
+                                        <a href="javascript:void(0);"><img src="../images/settings/3.svg" alt=""
+                                                class="icon"> Notification</a>
+                                        <input class="form-check-input ms-auto" checked type="checkbox" role="switch"
+                                            id="flexSwitchCheckDefault">
+                                    </div>
+                                </li>
+                                <li><a href="about-us.html"><img src="../images/settings/4.svg" alt="" class="icon">
+                                        About Us</a>
+                                </li>
+                                <li><a href="terms-and-conditions.html"><img src="../images/settings/5.svg" alt=""
+                                            class="icon"> Terms & Conditions <i
+                                            class="fa-regular fa-angle-right"></i></a></li>
+                                <li><a href="privacy-policy.html"><img src="../images/settings/6.svg" alt=""
+                                            class="icon">
+                                        Privacy Policy <i class=" fa-regular fa-angle-right"></i></a></li>
+                                <li><a href="faq.html"><img src="../images/settings/7.svg" alt="" class="icon"> FAQs</a>
+                                </li>
+                                <li><a href="account-privacy.html"><img src="../images/settings/10.svg" alt=""
+                                            class="icon"> Account Privacy</a></li>
+                                <!-- <li><a href="javascript:void(0);" data-bs-toggle="modal"
+                                        data-bs-target="#delete-ac-popup"><img src="../images/settings/8.svg" alt=""
+                                            class="icon"> Delete Account</a></li> -->
+                                <li><a href="help-and-support.html"><img src="../images/settings/9.svg" alt=""
+                                            class="icon">
+                                        Help & Support</a></li>
+                                <li><a href="javascript:void(0);" data-bs-toggle="modal"
+                                        data-bs-target="#logout-popup"><img src="../images/settings/logout.svg" alt=""
+                                            class="icon">Logout</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <section class="content-wrp account-privacy-pg">
+                <div class="row justify-content-center">
+                    <div class="col-lg-12">
+                        <div class="data-page">
+                            <h2><a href="#"><img src="../images/left-arrow.svg" class="bus-reg-left-arrow"></a>Select Plan</h2>
+                            <div class="row justify-content-center">
+                            <!-- card-1 -->
+                            <div class="col-lg-4 mb-4">
+                                
+                                <div class="pricing-basic-plan">
+                                    <h6 class="subscrip-heading">Basic</h6>
+                                <h3><span class="price-currency">$49</span><span class="price-duration">/month</span></h3>
+                                    <p class="plan-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit</p>
+                                    <hr>
+                                    <ul class="list-unstyled">
+                                        <li><img src="../images/basic-color-icon.svg" class="check-icon-1 me-2" alt="color-icon"> Lorem Ipsum</li>
+                                        <li><img src="../images/basic-color-icon.svg" class="check-icon-1 me-2" alt="color-icon"> Lorem Ipsum</li>
+                                        <li><img src="../images/basic-color-icon.svg" class="check-icon-1 me-2" alt="color-icon"> Lorem Ipsum</li>
+                                    </ul>
+                                    <button class="btn-outline-dark w-100" onclick="window.location.href='payment.html'">Get Started</button>
+                                </div>
+                            </div>
+                                <!-- card-2 -->
+                                    <div class="col-lg-4 mb-4">
+                                        <div class="standard active">
+                                            <div class="">
+                                            <h6 class="subscrip-heading">Standard</h6>
+                                            <h3><span class="price-currency">$49</span><span class="price-duration">/month</span></h3>
+                                            <p class="plan-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit</p>
+                                            <hr class="line-color">
+                                            <ul class="list-unstyled">
+                                                <li><img src="../images/basic-color-icon.svg" class="check-icon-1 me-2" alt="color-icon"> Lorem Ipsum</li>
+                                                <li><img src="../images/basic-color-icon.svg" class="check-icon-1 me-2" alt="color-icon"> Lorem Ipsum</li>
+                                                <li><img src="../images/basic-color-icon.svg" class="check-icon-1 me-2" alt="color-icon"> Lorem Ipsum</li>
+                                                <li><img src="../images/basic-color-icon.svg" class="check-icon-1 me-2" alt="color-icon"> Lorem Ipsum</li>
+                                            </ul>
+                                            <button class="btn-outline-dark active w-100" onclick="window.location.href='payment.html'">Get Started</button>
+                                        </div>
+                                        </div>
+                                    </div>
+                                <!-- card-3 -->
+                                    <div class="col-lg-4 mb-4">
+                                        <div class="pricing-basic-plan">
+                                            <h6 class="subscrip-heading">Premium</h6>
+                                            <h3><span class="price-currency">$49</span><span class="price-duration">/month</span></h3>
+                                            <p class="plan-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit</p>
+                                            <hr>
+                                            <ul class="list-unstyled">
+                                                <li><img src="../images/basic-color-icon.svg" class="check-icon-1 me-2" alt="color-icon">Lorem Ipsum</li>
+                                                <li><img src="../images/basic-color-icon.svg" class="check-icon-1 me-2" alt="color-icon"> Lorem Ipsum</li>
+                                                <li><img src="../images/basic-color-icon.svg" class="check-icon-1 me-2" alt="color-icon"> Lorem Ipsum</li>
+                                                <li><img src="../images/basic-color-icon.svg" class="check-icon-1 me-2" alt="color-icon"> Lorem Ipsum</li>
+                                                <li><img src="../images/basic-color-icon.svg" class="check-icon-1 me-2" alt="color-icon"> Lorem Ipsum</li>
+                                                <li><img src="../images/basic-color-icon.svg" class="check-icon-1 me-2" alt="color-icon"> Lorem Ipsum</li>
+                                            </ul>
+                                            <button class="btn-outline-dark w-100" onclick="window.location.href='payment.html'">Get Started</button>
+                                        </div>
+                                    </div>
+                                </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </section>
+    </main>
+
+    
+
+    <!-- LOGOUT-POPUP -->
+
+    <div class="modal fade small-modal" id="logout-popup" tabindex="-1" aria-labelledby="exampleModalLabel"
+        aria-hidden="false">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                <div class="modal-body text-center p-4">
+                    <img src="../images/logout_popup_icon.svg" alt="">
+                    <p class="mb-3">Are you sure you want to log out of your account?</p>
+                    <form action="../professional/login.html">
+                        <div class="btn-grp mt-4">
+                            <input type="button" value="Cancel" class="non-active-cta w-100" data-bs-dismiss="modal">
+                            <input type="submit" value="Logout" class="primary-cta w-100">
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- LOGOUT-POPUP -->
+
+
+
+    <!-- JS -->
+    <script src="../js/jquery.js"></script>
+    <script src="../js/bootstrap.bundle.min.js"></script>
+    <script src="../js/animation.js"></script>
+    <script src="../js/moment.min.js"></script>
+    <script src="../js/daterangepicker.min.js"></script>
+    <script src="../js/custom.js"></script>
+    <!-- JS -->
+</body>
+
+</html>
