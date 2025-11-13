@@ -258,58 +258,58 @@ $(document).ready(function () {
 // PET-PROFILE-SECTION
 
 
-document.addEventListener("DOMContentLoaded",function(){
-    
+document.addEventListener("DOMContentLoaded", function () {
+
     // SS250925 Begin
-    
+
     function initTabs() {
         $(".tab-wrapper").each(function () {
-          const $wrapper = $(this);
-          const $tabs = $wrapper.find(".cmn-tab-head ul li").not(".tab-bg");
-          const $bg = $wrapper.find(".tab-bg");
-          const $contents = $wrapper.find(".cmn-tab-content");
-          $tabs.each(function (i) {
-            const slug = $(this)
-              .text().trim().replace(/[\\/]/g, "")
-              .replace(/\s+/g, "-")
-              .replace(/[^\w-]/g, "")
-              .replace(/-+/g, "-")
-              .toLowerCase();
-            $(this).attr("data-filter", "." + slug);
-            $contents.eq(i).addClass(slug);
-          });
-          function updateTabBg() {
-            const $active = $tabs.filter(".active");
-            $bg.css({
-              left: $active.position().left,
-              top: $active.position().top,
-              width: $active.outerWidth(),
-              height: $active.outerHeight(),
+            const $wrapper = $(this);
+            const $tabs = $wrapper.find(".cmn-tab-head ul li").not(".tab-bg");
+            const $bg = $wrapper.find(".tab-bg");
+            const $contents = $wrapper.find(".cmn-tab-content");
+            $tabs.each(function (i) {
+                const slug = $(this)
+                    .text().trim().replace(/[\\/]/g, "")
+                    .replace(/\s+/g, "-")
+                    .replace(/[^\w-]/g, "")
+                    .replace(/-+/g, "-")
+                    .toLowerCase();
+                $(this).attr("data-filter", "." + slug);
+                $contents.eq(i).addClass(slug);
             });
-          }
-          $tabs.removeClass("active").first().addClass("active");
-          $contents.hide().removeClass("active").first().show().addClass("active");
-          updateTabBg();
-      
-          $tabs.on("click", function () {
-            const $t = $(this);
-            const filter = $t.attr("data-filter");
-            $tabs.removeClass("active");
-            $t.addClass("active");
+            function updateTabBg() {
+                const $active = $tabs.filter(".active");
+                $bg.css({
+                    left: $active.position().left,
+                    top: $active.position().top,
+                    width: $active.outerWidth(),
+                    height: $active.outerHeight(),
+                });
+            }
+            $tabs.removeClass("active").first().addClass("active");
+            $contents.hide().removeClass("active").first().show().addClass("active");
             updateTabBg();
-            $contents.filter(".active").removeClass("active").fadeOut(300);
-            $contents.filter(filter).addClass("active").fadeIn(300);
-          });
+
+            $tabs.on("click", function () {
+                const $t = $(this);
+                const filter = $t.attr("data-filter");
+                $tabs.removeClass("active");
+                $t.addClass("active");
+                updateTabBg();
+                $contents.filter(".active").removeClass("active").fadeOut(300);
+                $contents.filter(filter).addClass("active").fadeIn(300);
+            });
         });
-      }
-      initTabs();
-      $('a[data-bs-toggle="tab"]').on("shown.bs.tab");
-      
+    }
+    initTabs();
+    $('a[data-bs-toggle="tab"]').on("shown.bs.tab");
+
     // End Of SS250925
-    
+
     // SS091025 Begin
-    
-    if($(".cmn-accr").length){
+
+    if ($(".cmn-accr").length) {
         $(".cmn-accr-toggler").click(function () {
             $(this).next().stop(true, true).slideToggle();
             $(this).toggleClass("active");
@@ -319,15 +319,59 @@ document.addEventListener("DOMContentLoaded",function(){
             $(this).parent(".cmn-accr-item").siblings().find(".cmn-accr-content").slideUp();
             $(this).parents(".cmn-accr-item").siblings().find(".cmn-accr-content").slideUp();
         });
-    
+
         $(".cmn-accr-item").find(".cmn-accr-content").slideUp();
         $(".cmn-accr-item").eq(0).find(".cmn-accr-toggler").addClass('active');
         $(".cmn-accr-item").eq(0).find(".cmn-accr-content").slideDown();
         $(".cmn-accr-item").eq(0).toggleClass("active");
     };
-    if(document.querySelector("[data-fancybox]")){
+    if (document.querySelector("[data-fancybox]")) {
         Fancybox.bind("[data-fancybox]", {});
     }
-    
+
     // End Of SS091025
 })
+// p aad badge csategory 13-09-25
+
+$(document).ready(function () {
+$(function () {
+  function addBadge() {
+    var val = $.trim($("#categoryInput").val());
+    if (val !== "") {
+      var $badge = $('<span>' + val + ' <i class="fa-solid fa-xmark"></i></span>');
+      $("#badgeContainer").append($badge);
+      $("#categoryInput").val("");
+    }
+  }
+
+  // Enter key
+  $("#categoryInput").on("keydown", function (e) {
+    if (e.key === "Enter") {
+      e.preventDefault();
+      addBadge();
+    }
+  });
+
+  // Check icon click
+  $("#addBtn").on("click", function (e) {
+    e.preventDefault();
+    addBadge();
+  });
+
+  // Remove badge on X click (delegation)
+  $("#badgeContainer").on("click", "i.fa-xmark", function () {
+    $(this).parent("span").remove();
+  });
+});
+
+});
+
+//p drop down toggle
+
+$(document).ready(function(){
+   
+    $('.avilable-days input, .avilable-days a').on('click', function(e){
+        e.preventDefault(); 
+        $('#AvailableDays').slideToggle(); 
+    });
+});

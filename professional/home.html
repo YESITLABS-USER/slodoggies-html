@@ -58,7 +58,7 @@
                         <a class="nav-link" href="../professional/my-bussiness.html">
                             <img src="../images/side_menu/services.svg" alt="">
                             <img src="../images/side_menu/services_fill.svg" alt="" class="fill-icon">
-                            My Business
+                            Services
                         </a>
                         <a class="nav-link" href="../professional/my-profile.html">
                             <img src="../images/side_menu/profile.svg" alt="">
@@ -380,7 +380,7 @@
                                                 </button>
                                                 <span>10</span>
                                             </li>
-                                            <li class="interested">
+                                            <!-- <li class="interested">
                                                 <label class="utility-icon">
                                                     <input type="checkbox" hidden class="post-interested" checked>
                                                     <img src="../images/interested_star.svg" alt="">
@@ -388,7 +388,15 @@
                                                             class="filled">
                                                 </label>
                                                 <span>Interested</span>
-                                            </li>
+                                            </li> -->
+                                            <li class="interested">
+                                            <label class="utility-icon">
+                                                <input type="checkbox" hidden="" class="post-interested">
+                                                <img src="../images/post_save.svg" alt="">
+                                                <img src="../images/post_save_filled.svg" alt="" class="filled">
+                                            </label>
+                                            <!-- <span>Interested</span> -->
+                                        </li>
                                         </ul>
                                     </div>
                                 </div>
@@ -491,7 +499,7 @@
                                                 </button>
                                                 <span>10</span>
                                             </li>
-                                            <li class="interested">
+                                            <!-- <li class="interested">
                                                 <label class="utility-icon">
                                                     <input type="checkbox" hidden class="post-interested" checked>
                                                     <img src="../images/interested_star.svg" alt="">
@@ -499,7 +507,15 @@
                                                             class="filled">
                                                 </label>
                                                 <span>Interested</span>
-                                            </li>
+                                            </li> -->
+                                            <li class="interested">
+                                            <label class="utility-icon">
+                                                <input type="checkbox" hidden="" class="post-interested">
+                                                <img src="../images/post_save.svg" alt="">
+                                                <img src="../images/post_save_filled.svg" alt="" class="filled">
+                                            </label>
+                                            <!-- <span>Interested</span> -->
+                                        </li>
                                         </ul>
                                     </div>
                                 </div>
@@ -520,8 +536,8 @@
                     <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
                     <div class="modal-body text-center">
                         <img src="../images/popper_icon.svg" alt="">
-                        <h1>Welcome to SloDoggies!</h1>
-                        <p class="mb-3">You're officially part of the SloDoggies pack! Let's keep the tail wagging!</p>
+                        <h1>Welcome to the Pack!</h1>
+                        <p class="mb-3">Your business profile is all set. Start engaging with users, managing leads, and promoting your services to local dog owners!</p>
                         <button type="button" class="primary-cta w-100 text-center" data-bs-dismiss="modal"
                                 data-bs-toggle="modal" data-bs-target="#add-pet-popup">Get Started</button>
                     </div>
@@ -574,7 +590,10 @@
                                         aria-labelledby="pills-post-tab" tabindex="0">
                                     <div class="create-post-event-in">
                                         <form action="">
-
+                                            <label class="heading">Who's this post about?</label>
+                                            <button type="button" class="add-pet-details">
+                                                <img src="../images/pets/add_pet_icon.svg" alt="">
+                                            </button>
                                             <label class="heading">Upload Media</label>
                                             <div class="upload-media-wrp">
                                                 <label>
@@ -587,12 +606,29 @@
                                             <textarea class="description" placeholder="Enter Description"></textarea>
                                             <label class="heading">Hashtags</label>
                                             <input type="text" placeholder="Add #tags" class="text-field">
-                                            <label class="heading">Zip Code</label>
+
+                                            <label class="heading">Current Location</label>
+                                        <button type="button" class="current-location loc-text-icon">
+                                            <i class="fa-regular fa-location-crosshairs"></i>
+                                            use my current location
+                                        </button>
+                                        <label class="heading bod-bu-text">Enter your Address</label>
+                                        <label class="heading">Street address</label>
+                                        <input type="text" placeholder="Enter Street Address" class="text-field">
+                                        <label class="heading">City</label>
+                                        <input type="text" placeholder="Enter City" class="text-field">
+                                        <label class="heading">State</label>
+                                        <input type="text" placeholder="Enter State" class="text-field">
+                                        <label class="heading">Zip Code</label>
+                                        <input type="text" placeholder="Enter Zip Code" class="text-field text-input-zip">
+
+
+                                            <!-- <label class="heading">Zip Code</label>
                                             <button type="button" class="current-location">
                                                 <i class="fa-regular fa-location-crosshairs"></i>
                                                 use my current location
                                             </button>
-                                            <input type="text" placeholder="Enter your Zip Code" class="text-field">
+                                            <input type="text" placeholder="Enter Zip Code" class="text-field">
                                             <label class="heading">Privacy Settings</label>
                                             <div class="settings-list">
                                                 <label>
@@ -604,8 +640,8 @@
                                                 <label>
                                                     Private (Only me) <input type="radio" value="3" name="settings">
                                                 </label>
-                                            </div>
-                                            <input type="button" value="Post" class="primary-cta w-100"
+                                            </div> -->
+                                            <input type="button" value="Post" class="primary-cta pop-cta w-100"
                                                     data-bs-dismiss="modal" data-bs-toggle="modal"
                                                     data-bs-target="#post-created-success">
                                         </form>
@@ -641,18 +677,24 @@
                                                 <option value="2">5-10 Years</option>
                                                 <option value="3">10-20 Years</option>
                                             </select>
-                                            <label class="heading">Flat/ House no. / Building name</label>
+                                            <!-- <label class="heading">Flat/ House no. / Building name</label>
                                             <input type="text" placeholder="Enter Flat/ House no. / Building name"
                                                     class="text-field">
                                             <label class="heading">Area/ Sector</label>
                                             <input type="text" placeholder="Enter Area/ Sector" class="text-field">
                                             <label class="heading">Nearby Landmark (optional)</label>
-                                            <input type="text" placeholder="Enter Nearby Landmark" class="text-field">
+                                            <input type="text" placeholder="Enter Nearby Landmark" class="text-field"> -->
+                                            <label class="heading">Business Address</label>
+                                            <input type="text" placeholder="Enter Business Address" class="text-field">
+                                            <label class="heading">City</label>
+                                            <input type="text" placeholder="Enter City" class="text-field">
+                                            <label class="heading">State</label>
+                                            <input type="text" placeholder="Enter Area/ Sector" class="text-field">
                                             <label class="heading">Zip Code</label>
-                                            <button type="button" class="current-location">
+                                            <!-- <button type="button" class="current-location">
                                                 <i class="fa-regular fa-location-crosshairs"></i>
                                                 use my current location
-                                            </button>
+                                            </button> -->
                                             <input type="text" placeholder="Enter your Zip Code" class="text-field">
                                             <label class="heading">Additional Settings</label>
                                             <div class="settings-list form-switch p-0">
@@ -859,7 +901,7 @@
                         <div id="carouselExample" class="carousel slide">
                             <div class="carousel-inner">
                                 <div class="carousel-item active">
-                                    <img src="../images/media/1.svg" alt="" class="post-detail-image">
+                                    <img src="../images/media/1.2.svg" alt="" class="post-detail-image">
                                 </div>
                                 <div class="carousel-item">
                                     <img src="../images/media/2.svg" alt="" class="post-detail-image">
@@ -1417,6 +1459,42 @@
 
         <!-- REPORT-POST-POPUP -->
 
+            <!-- REPORT-POST-COMMENT -->
+
+        <div class="modal fade report-modal" id="report-comment-popup" tabindex="-1" aria-labelledby="exampleModalLabel"
+                aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    <div class="modal-body p-0">
+                        <div class="create-post-event-wrp">
+                            <h3>Report Comment</h3>
+                            <div class="create-post-event-in">
+                                <form action="">
+                                    <label class="heading">Why are you reporting this comment?</label>
+                                    <div class="reporting-list">
+                                        <p>Bullying or unwanted contact Violence</p> 
+                                        <p>hate or exploitation False Information Scam</p>
+                                        <p>False Information</p>
+                                        <p>fraud or spam</p>
+                                    </div>
+                                    <label class="heading">Message (Optional)</label>
+                                    <textarea class="description" placeholder="Write something here...."></textarea>
+                                    <div class="btn-grp mt-4">
+                                        <input type="button" value="Cancel" class="non-active-cta w-100"
+                                                data-bs-dismiss="modal">
+                                        <input type="submit" value="Send report" class="primary-cta w-100">
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- REPORT-POST-COMMENT -->
+
         <!-- Your-ad-is-under-review!-POPUP -->
 
         <div class="modal fade small-modal" id="fluent-emoji" tabindex="-1" aria-labelledby="exampleModalLabel"
@@ -1487,7 +1565,6 @@
         <!-- LOGOUT-POPUP -->
 
 
-
         <!-- JS -->
         <script src="../js/jquery.js"></script>
         <script src="../js/bootstrap.bundle.min.js"></script>
@@ -1499,3 +1576,5 @@
     </body>
 
 </html>
+
+

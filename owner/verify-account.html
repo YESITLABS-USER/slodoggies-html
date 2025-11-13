@@ -41,13 +41,18 @@
                         </p>
                         <form action="../owner/new-password.html">
                             <div class="input-multigrp">
-                                <input type="number" class="input-field-code-in inputs" maxlength="1"
+                                <input type="text" placeholder="0" inputmode="numeric" pattern="[0-9]*"
+                                    oninput="this.value = this.value.replace(/[^0-9]/g, '');"
+                                    class="input-field-code-in inputs" maxlength="1"
                                     onkeypress="if(this.value.length==1) return false;">
-                                <input type="number" class="input-field-code-in inputs" maxlength="1"
+                                <input type="text" placeholder="0" inputmode="numeric" pattern="[0-9]*"
+                                    oninput="this.value = this.value.replace(/[^0-9]/g, '');" class="input-field-code-in inputs" maxlength="1"
                                     onkeypress="if(this.value.length==1) return false;">
-                                <input type="number" class="input-field-code-in inputs" maxlength="1"
+                                <input type="text" placeholder="0" inputmode="numeric" pattern="[0-9]*"
+                                    oninput="this.value = this.value.replace(/[^0-9]/g, '');" class="input-field-code-in inputs" maxlength="1"
                                     onkeypress="if(this.value.length==1) return false;">
-                                <input type="number" class="input-field-code-in inputs" maxlength="1"
+                                <input type="text" placeholder="0" inputmode="numeric" pattern="[0-9]*"
+                                    oninput="this.value = this.value.replace(/[^0-9]/g, '');" class="input-field-code-in inputs" maxlength="1"
                                     onkeypress="if(this.value.length==1) return false;">
                             </div>
                             <input type="submit" value="Verify OTP" class="primary-cta">
@@ -70,5 +75,4 @@
     <script src="../js/custom.js"></script>
     <!-- JS -->
 </body>
-
 </html>

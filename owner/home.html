@@ -734,12 +734,20 @@
                                         <textarea class="description" placeholder="Enter Description"></textarea>
                                         <label class="heading">Hashtags</label>
                                         <input type="text" placeholder="Add #tags" class="text-field">
-                                        <label class="heading">Zip Code</label>
-                                        <button type="button" class="current-location">
+                                        <label class="heading">Current Location</label>
+                                        <button type="button" class="current-location loc-text-icon">
                                             <i class="fa-regular fa-location-crosshairs"></i>
                                             use my current location
                                         </button>
-                                        <input type="text" placeholder="Enter your Zip Code" class="text-field">
+                                        <label class="heading bod-bu-text">Enter your Address</label>
+                                        <label class="heading">Street address</label>
+                                        <input type="text" placeholder="Enter Street Address" class="text-field">
+                                        <label class="heading">City</label>
+                                        <input type="text" placeholder="Enter City" class="text-field">
+                                        <label class="heading">State</label>
+                                        <input type="text" placeholder="Enter State" class="text-field">
+                                        <label class="heading">Zip Code</label>
+                                        <input type="text" placeholder="Enter Zip Code" class="text-field text-input-zip">
                                         <label class="heading">Privacy Settings</label>
                                         <div class="settings-list">
                                             <label>
@@ -804,11 +812,17 @@
                                             placeholder="Select Date And Time" class="text-field">
                                         <label class="heading">Event Duration</label>
                                         <input type="text" placeholder="Select Duration" class="text-field">
+                                        <label class="heading">Street address</label>
+                                        <input type="text" placeholder="Enter Street Address" class="text-field">
+                                        <label class="heading">City</label>
+                                        <input type="text" placeholder="Enter City" class="text-field">
+                                        <label class="heading">State</label>
+                                        <input type="text" placeholder="Enter State" class="text-field">
                                         <label class="heading">Zip Code</label>
-                                        <button type="button" class="current-location">
+                                        <!-- <button type="button" class="current-location">
                                             <i class="fa-regular fa-location-crosshairs"></i>
                                             use my current location
-                                        </button>
+                                        </button> -->
                                         <input type="text" placeholder="Enter your Zip Code" class="text-field">
                                         <label class="heading">Additional Settings</label>
                                         <div class="settings-list form-switch p-0">
@@ -888,10 +902,10 @@
                                 <label class="heading">Pet name</label>
                                 <input type="text" placeholder="Enter Pet Name" class="text-field">
                                 <label class="heading">Pet breed</label>
-                                <input type="text" placeholder="Enter Pet Breed" class="text-field">
+                                <input type="text" placeholder="Enter Breed" class="text-field">
                                 <label class="heading">Pet Age</label>
                                 <select class="select-field">
-                                    <option value="0" selected disabled hidden>Enter Pet Age</option>
+                                    <option value="0" selected disabled hidden>Select Pet Age</option>
                                     <option value="1">0-5 Years</option>
                                     <option value="2">5-10 Years</option>
                                     <option value="3">10-20 Years</option>
@@ -1290,8 +1304,9 @@
                                             <div class="post-comment-pawlike">
                                                 <label class="utility-icon">
                                                     <input type="checkbox" hidden class="post-like" checked>
-                                                    <img src="../images/likepaw.svg" alt="">
-                                                    <img src="../images/likepaw_filled.svg" alt="" class="filled">
+                                                    
+                                                    <img src="../images/likepaw_filled.svg" alt="" >
+                                                    <img src="../images/likepaw.svg" alt="" class="filled">
                                                 </label>
                                                 <span>1</span>
                                             </div>
@@ -1558,6 +1573,5 @@
     <script src="../js/daterangepicker.min.js"></script>
     <script src="../js/custom.js"></script>
     <!-- JS -->
-</body>
-
+</body> 
 </html>
